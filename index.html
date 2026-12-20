@@ -1,0 +1,1693 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png" />
+<title>あなたの取扱説明書診断｜10問でわかる、あなたの扱い方</title>
+<meta name="description" content="10問・約1分。充電方法、喜ぶ言葉、地雷、機嫌が悪いときのサインまで。あなたの取扱説明書ができます。みんなはどう扱われたい？" />
+<!-- OGP: GitHub Pages公開後、og:image / twitter:image を絶対URL（https://ユーザー名.github.io/リポジトリ名/assets/ogp.png）に書き換えるとX等で確実に表示されます -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="あなたの取扱説明書診断" />
+<meta property="og:title" content="あなたの取扱説明書診断｜10問でわかる、あなたの扱い方" />
+<meta property="og:description" content="10問・約1分。充電方法、喜ぶ言葉、地雷、機嫌が悪いときのサインまで。あなたの取扱説明書ができます。みんなはどう扱われたい？" />
+<meta property="og:image" content="assets/ogp.png" />
+<meta property="og:image:width" content="1500" />
+<meta property="og:image:height" content="500" />
+<meta property="og:locale" content="ja_JP" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="あなたの取扱説明書診断｜10問でわかる、あなたの扱い方" />
+<meta name="twitter:description" content="10問・約1分で、あなたの充電方法・喜ぶ言葉・地雷が分かる取扱説明書ができます。" />
+<meta name="twitter:image" content="assets/ogp.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Mochiy+Pop+One&family=Cherry+Bomb+One&family=Jua&family=Noto+Sans+KR:wght@700;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+ --paper:#63c7f7; --card:#ffffff; --ink:#33224d; --muted:#6b5a8a; --dim:#8d7bb0;
+ --coral:#ff5da2; --coral-d:#d81b74; --mint:#8b6fe8; --mint-bg:#efe9ff;
+ --sky:#2196e8; --sky-bg:#e0f3ff; --butter:#ffc91f; --butter-bg:#fff3c4;
+ --pink:#ff7ab8; --pink-bg:#ffe3f1; --lav:#9b7ff0; --lav-bg:#efe9ff;
+ --line:#b79ced; --shadow:0 6px 0 rgba(109,61,240,.22),0 18px 34px -16px rgba(51,34,77,.45);
+}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100}
+body{margin:0;color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Noto Sans JP","Noto Sans KR",sans-serif;
+ background:
+  radial-gradient(560px 360px at 96% -80px,rgba(255,201,31,.45),transparent 65%),
+  radial-gradient(640px 440px at -10% 10%,rgba(255,93,162,.35),transparent 65%),
+  radial-gradient(720px 540px at 110% 80%,rgba(155,127,240,.40),transparent 65%),
+  linear-gradient(rgba(255,255,255,.38) 1.5px,transparent 1.5px),
+  linear-gradient(90deg,rgba(255,255,255,.38) 1.5px,transparent 1.5px),
+  linear-gradient(180deg,#4db8f0 0%,#63c7f7 42%,#8fd8fb 100%);
+ background-size:auto,auto,auto,28px 28px,28px 28px,auto;
+ min-height:100dvh;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+button{font:inherit;cursor:pointer;min-height:44px;color:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:10px}
+[hidden]{display:none!important}
+.wrap{position:relative;max-width:680px;margin:0 auto;padding:10px 18px 54px}
+.toolbar{position:sticky;top:8px;z-index:50;display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.lang-toggle{display:flex;background:#fff;border:2.5px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 3px 0 var(--line)}
+.lang-toggle button{border:none;background:transparent;border-radius:999px;padding:6px 14px;font-weight:900;font-size:14.5px;min-height:36px;color:var(--muted)}
+.lang-toggle button.active{background:linear-gradient(180deg,#ff7ab8,#f43f8e);color:#fff}
+.sound-btn{background:#fff;border:2.5px solid var(--line);border-radius:999px;width:46px;min-height:44px;font-size:19px;box-shadow:0 3px 0 var(--line);display:grid;place-items:center}
+.result-girl{width:min(400px,94%);margin:18px auto 0;border:3.5px solid var(--accent,#ff5da2);border-radius:26px;overflow:hidden;transform:rotate(-1.5deg);box-shadow:0 6px 0 rgba(109,61,240,.3);background:var(--accent-bg,#ffe3f1)}
+.result-girl img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.type-cell .tc-girl{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.type-detail .td-girl{width:min(360px,92%);margin:0 auto;border-radius:22px;overflow:hidden;border:3px solid var(--lav);transform:rotate(-1.5deg)}
+.type-detail .td-girl img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.compat .c-girl{width:104px;height:104px;margin:10px auto 4px;border-radius:20px;object-fit:cover;display:block;border:2.5px solid #fff;box-shadow:0 3px 0 rgba(109,61,240,.25)}
+.pop{font-family:"Mochiy Pop One","Jua","Zen Maru Gothic","Noto Sans KR",sans-serif;font-weight:400}
+
+/* ---------- title ---------- */
+.hero{margin:0;border-radius:26px;overflow:hidden;border:3.5px solid #fff;box-shadow:0 6px 0 rgba(109,61,240,.35),0 22px 40px -18px rgba(51,34,77,.55);position:relative;background:#63c7f7}
+.hero-art{display:block;width:100%;height:auto;aspect-ratio:16/11}
+.hero-art .logo-text{font-family:"Cherry Bomb One","Mochiy Pop One","Jua","Zen Maru Gothic","Noto Sans KR",sans-serif;font-size:188px;letter-spacing:4px;paint-order:stroke;stroke-linejoin:round}
+.hero-art .ribbon-text{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:31px;letter-spacing:3px}
+.eyebrow{text-align:center;margin:16px 0 0}
+.eyebrow span{display:inline-block;background:#6d3df0;color:#fff;font-weight:900;letter-spacing:.18em;font-size:13.5px;padding:7px 18px 7px 21px;border-radius:999px;border:2.5px solid #fff;box-shadow:0 4px 0 rgba(51,34,77,.35)}
+h1{text-align:center;font-family:"Mochiy Pop One","Jua","Zen Maru Gothic","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(24px,7.4vw,46px);line-height:1.35;margin:10px 0 2px;white-space:nowrap;color:#33224d;text-shadow:2px 2px 0 rgba(255,255,255,.75)}
+h1 .hl{color:var(--coral-d);background:linear-gradient(transparent 60%,#ffd1e6 60%);padding:0 .08em;border-radius:4px}
+.lead{text-align:center;font-size:17px;line-height:1.72;color:#33224d;margin:8px auto 0;max-width:32em;font-weight:700}
+.lead strong{color:var(--coral-d)}
+.manual-preview{margin:20px auto 0;max-width:520px;background:var(--card);border:3px dashed var(--coral);border-radius:20px;padding:15px 20px 11px;box-shadow:var(--shadow);position:relative;transform:rotate(-.6deg)}
+.manual-preview::before{content:attr(data-label);position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-1deg);background:linear-gradient(180deg,#ff7ab8,#f43f8e);color:#fff;font-weight:900;font-size:14px;letter-spacing:.08em;padding:5px 18px;border-radius:999px;border:2.5px solid #fff;white-space:nowrap;box-shadow:0 4px 0 rgba(109,61,240,.4)}
+.manual-preview ul{list-style:none;margin:8px 0 2px;padding:0;display:grid;gap:7px}
+.manual-preview li{display:flex;align-items:center;gap:12px;font-size:16.5px;font-weight:900}
+.manual-preview li small{font-weight:700;color:var(--muted);font-size:14px}
+.mp-ic{flex:0 0 auto;width:32px;height:32px;border-radius:11px;display:grid;place-items:center}
+.mp-ic svg{width:20px;height:20px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:16px 0 0}
+.chip{background:#fff;border:2.5px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:900;font-size:15px;box-shadow:0 3px 0 var(--line)}
+.chip b{color:var(--coral-d);font-size:17px}
+.friend-banner{margin-top:22px;border:3px solid var(--mint);border-radius:18px;padding:16px 18px;background:var(--mint-bg);text-align:center;font-size:16.5px;line-height:1.8;font-weight:700}
+.friend-banner b{color:#6d3df0;font-size:19px}
+.start-btn{display:block;width:100%;margin:18px 0 0;border:none;border-radius:999px;padding:18px 16px;font-family:"Mochiy Pop One","Jua","Zen Maru Gothic","Noto Sans KR",sans-serif;font-size:clamp(21px,5.6vw,25px);color:#fff;background:linear-gradient(180deg,#ff7ab8,#f43f8e);border:3px solid #fff;box-shadow:0 6px 0 #a4135f,0 18px 34px -12px rgba(216,27,116,.65);transition:transform .1s,box-shadow .1s}
+.start-btn:hover{filter:brightness(1.05)}
+.start-btn:active{transform:translateY(4px);box-shadow:0 2px 0 #a4135f}
+.start-sub{text-align:center;color:#33224d;font-size:14.5px;margin-top:14px;line-height:1.7;font-weight:700}
+.steps{margin-top:28px;background:var(--card);border:3px solid var(--line);border-radius:20px;padding:6px 20px;box-shadow:var(--shadow)}
+.steps div{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:2px dotted var(--line)}
+.steps div:last-child{border-bottom:none}
+.steps .n{flex:0 0 auto;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-family:"Mochiy Pop One","Jua",sans-serif;font-size:17px;color:#fff}
+.steps p{margin:0;font-size:16px;font-weight:900;line-height:1.55}
+.steps p small{display:block;font-weight:700;color:var(--muted);font-size:13.5px}
+.sub-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+@media(max-width:460px){.sub-actions{grid-template-columns:1fr}}
+.sub-btn{border-radius:18px;padding:16px 12px;font-size:16.5px;font-weight:900;line-height:1.5;background:#fff;border:3px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.sub-btn:hover{border-color:var(--coral)}
+.sub-btn small{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+
+/* ---------- quiz ---------- */
+.quiz-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}
+.back-btn{background:#fff;color:#6d3df0;border:2.5px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:900;font-size:15px;box-shadow:0 3px 0 var(--line)}
+.back-btn:disabled{opacity:.35}
+.q-count{font-weight:900;font-size:19px;color:#33224d;text-shadow:1.5px 1.5px 0 rgba(255,255,255,.7)}.q-count .cur{color:var(--coral-d);font-size:32px;font-family:"Mochiy Pop One","Jua",sans-serif}.q-count .tot{color:#5a4678}
+.progress{height:16px;border-radius:999px;background:#fff;border:3px solid #6d3df0;overflow:hidden;margin:14px 0 8px}
+.progress>div{height:100%;width:0;border-radius:999px;background:repeating-linear-gradient(-45deg,var(--coral) 0 14px,#ff9ec7 14px 28px);transition:width .35s}
+.q-cheer{text-align:right;font-size:13.5px;font-weight:900;color:#5b21b6;text-shadow:1px 1px 0 rgba(255,255,255,.75);min-height:20px}
+.q-card{margin-top:12px;background:var(--card);border:3px solid var(--line);border-radius:24px;padding:26px 22px 24px;box-shadow:var(--shadow)}
+.q-tag{display:inline-block;font-size:14px;font-weight:900;letter-spacing:.1em;background:var(--butter);color:#5c4300;border:2.5px solid #fff;box-shadow:0 3px 0 rgba(109,61,240,.35);border-radius:999px;padding:4px 16px;transform:rotate(-1.5deg)}
+h2.q-text{font-size:clamp(23px,6vw,30px);line-height:1.55;margin:16px 0 22px;font-weight:900}
+.choices{display:grid;gap:14px}
+.choice{display:flex;align-items:center;gap:14px;text-align:left;width:100%;background:#fff;color:var(--ink);border:3px solid var(--line);border-radius:18px;padding:19px 18px;font-size:17.5px;font-weight:900;line-height:1.6;box-shadow:0 4px 0 var(--line);transition:transform .1s,border-color .1s}
+.choice:hover{border-color:var(--coral);transform:translateY(-1px)}
+.choice .key{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-family:"Mochiy Pop One","Jua",sans-serif;font-size:17px;color:#fff;background:var(--sky)}
+.choice:nth-child(2) .key{background:var(--pink)}
+.choice.picked{border-color:var(--coral);background:var(--pink-bg);box-shadow:0 4px 0 var(--coral)}
+.quiz-hint{text-align:center;color:#4a3566;font-size:13.5px;margin-top:18px;font-weight:700}
+.fade-in{animation:fadeIn .3s ease both}@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ---------- result ---------- */
+.result-head{text-align:center;margin-top:6px}
+.result-head .small{display:inline-block;font-weight:900;letter-spacing:.2em;font-size:14px;color:#fff;background:#6d3df0;border:2.5px solid #fff;box-shadow:0 4px 0 rgba(51,34,77,.35);border-radius:999px;padding:5px 18px}
+.share-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin-top:18px;border-radius:999px;padding:19px 16px;font-size:20px;font-weight:900;color:#fff;text-decoration:none;background:#141414;border:3px solid #fff;box-shadow:0 6px 0 #6d3df0,0 18px 32px -14px rgba(51,34,77,.55)}
+.share-btn:active{transform:translateY(3px);box-shadow:0 3px 0 #6d3df0}
+.share-btn .x-mark{font-size:24px;line-height:1}
+.share-note{text-align:center;color:#33224d;font-size:13.5px;margin-top:10px;line-height:1.7;font-weight:700}
+.manual{position:relative;margin-top:20px;border-radius:26px;background:var(--card);border:3.5px solid var(--accent,#ff5da2);box-shadow:var(--shadow);padding:30px 24px 26px;overflow:hidden}
+.manual::before{content:"";position:absolute;inset:0 0 auto 0;height:14px;background:repeating-linear-gradient(-45deg,var(--accent,#ff5da2) 0 18px,#fff 18px 30px);opacity:.85}
+.manual .m-label{text-align:center;font-weight:900;letter-spacing:.3em;font-size:14px;color:var(--muted);margin:8px 0 0}
+.type-icon{width:104px;height:104px;margin:16px auto 0;border-radius:34px;display:grid;place-items:center;background:var(--accent-bg,#ffe3f1);border:3px solid var(--accent,#ff5da2);transform:rotate(-3deg);box-shadow:0 5px 0 rgba(109,61,240,.3)}
+.type-icon svg{width:58px;height:58px}
+.nickname{text-align:center;font-family:"Mochiy Pop One","Jua","Zen Maru Gothic","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(27px,7.8vw,44px);line-height:1.35;margin:18px 0 0;color:var(--ink)}
+.spec{text-align:center;font-size:17.5px;font-weight:900;line-height:1.75;color:#4a3566;margin:12px auto 0;max-width:30em}
+.spec b{color:var(--coral-d)}
+.manual h3.sec{display:flex;align-items:center;gap:12px;margin:30px 0 14px;font-size:17px;font-weight:900;letter-spacing:.14em;color:var(--ink)}
+.manual h3.sec::before,.manual h3.sec::after{content:"";flex:1;border-top:3px dotted #d9c8ff}
+.kv{display:grid;gap:11px}
+.kv-item{display:flex;gap:14px;align-items:flex-start;border-radius:18px;padding:15px 16px;text-align:left}
+.kv-item .k-ic{flex:0 0 auto;width:42px;height:42px;border-radius:14px;background:#fff;display:grid;place-items:center;box-shadow:0 3px 0 rgba(109,61,240,.22)}
+.kv-item .k-ic svg{width:24px;height:24px}
+.kv-item dt{font-size:13.5px;font-weight:900;letter-spacing:.12em;margin:0 0 3px}
+.kv-item dd{margin:0;font-size:16.5px;font-weight:900;line-height:1.68}
+.kv-item dd small{display:block;font-weight:700;color:#5a4678;font-size:14.5px;margin-top:2px}
+.traits{list-style:none;margin:0;padding:0;display:grid;gap:9px;text-align:left}
+.traits li{display:flex;gap:11px;align-items:flex-start;font-size:16px;line-height:1.65;font-weight:900;background:#fff;border:2.5px solid var(--line);border-radius:14px;padding:11px 14px}
+.traits li::before{content:"✓";flex:0 0 auto;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:900;color:#fff;background:var(--mint);margin-top:1px}
+.traits li:nth-child(even)::before{background:var(--pink)}
+.axes{display:grid;gap:16px;text-align:left}
+.axis-labels{display:flex;justify-content:space-between;font-size:14.5px;font-weight:900;margin-bottom:6px;gap:8px}
+.axis-labels .win{color:var(--coral-d);font-size:16px}
+.axis-labels .lose{color:var(--dim)}
+.axis-bar{height:16px;border-radius:999px;overflow:hidden;display:flex;background:var(--sky-bg);border:2.5px solid var(--line)}
+.axis-bar .fill{height:100%;background:repeating-linear-gradient(-45deg,var(--coral) 0 12px,#ff9ec7 12px 24px);transition:width .6s}
+.compat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:500px){.compat{grid-template-columns:1fr}}
+.compat .c{border-radius:18px;padding:16px 14px;text-align:center;background:#fff}
+.compat .good{border:3px solid var(--mint);background:var(--mint-bg)}
+.compat .bad{border:3px solid var(--coral);background:var(--pink-bg)}
+.compat .c-label{font-size:13.5px;font-weight:900;letter-spacing:.1em}
+.compat .good .c-label{color:#6d3df0}.compat .bad .c-label{color:var(--coral-d)}
+.compat .c-icon{width:52px;height:52px;margin:10px auto 4px;border-radius:18px;display:grid;place-items:center;background:#fff}
+.compat .c-icon svg{width:30px;height:30px}
+.compat .c-nick{font-size:18px;font-weight:900;line-height:1.45}
+.compat .c-why{font-size:13.5px;font-weight:700;color:#5a4678;line-height:1.65;margin-top:5px}
+.today{margin-top:24px;border:3px dashed #e8a100;border-radius:18px;padding:15px 18px;background:var(--butter-bg);font-size:16px;line-height:1.75;font-weight:900;text-align:center}
+.today b{color:#8a5f00}
+.manual .m-foot{margin:24px 0 0;text-align:center;font-size:14.5px;font-weight:900;color:var(--muted)}
+.manual .m-foot b{color:var(--coral-d)}
+.friend-compat{margin-top:18px;border:3px solid var(--mint);border-radius:20px;padding:18px;background:var(--mint-bg);text-align:center;line-height:1.8;font-size:16px;font-weight:700}
+.friend-compat .fc-title{font-weight:900;letter-spacing:.14em;color:#6d3df0;font-size:14px}
+.friend-compat .fc-main{font-size:20px;font-weight:900;margin-top:6px}
+.friend-compat .fc-main b{color:var(--coral-d);font-size:24px}
+.action-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:18px}
+@media(max-width:520px){.action-row{grid-template-columns:1fr 1fr}.action-row .retry{grid-column:1/-1}}
+.action-btn{border-radius:18px;padding:16px 10px;font-size:16.5px;font-weight:900;line-height:1.45;background:#fff;border:3px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.action-btn:hover{border-color:var(--coral)}
+.action-btn.retry{border-color:var(--coral);color:var(--coral-d);box-shadow:0 4px 0 #ffb3d4;background:#fff0f7}
+.pr-slot{margin-top:34px;border:3px solid var(--line);border-radius:20px;padding:18px;background:#fff;box-shadow:var(--shadow)}
+.pr-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.pr-badge{font-size:13px;font-weight:900;letter-spacing:.18em;color:#fff;background:#6d3df0;border-radius:6px;padding:3px 10px}
+.pr-head span{font-size:14px;font-weight:900;color:var(--muted)}
+.pr-card{display:flex;gap:16px;align-items:center}
+.pr-visual{flex:0 0 auto;width:84px;height:84px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(135deg,var(--butter-bg),var(--pink-bg));border:3px dashed var(--coral)}
+.pr-visual svg{width:44px;height:44px}
+.pr-card h3{margin:0 0 6px;font-size:17.5px;line-height:1.5}
+.pr-card p{margin:0;font-size:14.5px;line-height:1.72;color:var(--muted);font-weight:700}
+@media(max-width:480px){.pr-visual{width:70px;height:70px}}
+/* --- 忍者AdMax 広告枠（タグ貼り付け前はプレースホルダー表示） --- */
+.ad-slot{margin:26px auto 0;text-align:center}
+.ad-label{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.22em;color:#fff;background:#8d7bb0;border-radius:5px;padding:2px 10px 2px 13px;margin-bottom:6px}
+.ad-box{margin:0 auto;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.55);border:2.5px dashed var(--line);border-radius:14px;color:var(--dim);font-size:13px;font-weight:900;letter-spacing:.14em;overflow:hidden}
+.ad-box:empty{display:none}
+.ad-slot-result .ad-box{width:min(300px,100%);min-height:250px}
+.ad-slot-top{margin-top:30px}
+.ad-slot-top .ad-box{width:min(468px,100%);min-height:100px}
+.ad-slot iframe,.ad-slot img{max-width:100%}
+
+/* ---------- type list ---------- */
+.list-head{text-align:center}
+.list-head h2{font-family:"Mochiy Pop One","Jua","Zen Maru Gothic","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(27px,7vw,38px);margin:14px 0 8px;line-height:1.42;color:#33224d;text-shadow:2px 2px 0 rgba(255,255,255,.75)}
+.list-head h2 .hl{color:var(--coral-d)}
+.list-head p{color:#33224d;line-height:1.8;margin:0 auto;max-width:32em;font-size:15.5px;font-weight:700}
+.type-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+@media(max-width:560px){.type-grid{grid-template-columns:repeat(2,1fr)}}
+.type-cell{border:3px solid var(--line);border-radius:20px;padding:18px 8px 14px;text-align:center;background:#fff;box-shadow:0 4px 0 var(--line)}
+.type-cell:hover{border-color:var(--coral)}
+.type-cell.sel{border-color:var(--coral);background:#fff0f7;box-shadow:0 4px 0 #ffb3d4}
+.type-cell .tc-icon{width:58px;height:58px;margin:0 auto;border-radius:20px;display:grid;place-items:center}
+.type-cell .tc-icon svg{width:33px;height:33px}
+.type-cell .tn{font-size:15px;font-weight:900;line-height:1.5;margin-top:9px}
+.type-detail{margin-top:20px;border:3px solid var(--lav);border-radius:22px;padding:24px 20px;background:var(--card);box-shadow:var(--shadow)}
+.type-detail .td-icon{width:76px;height:76px;margin:0 auto;border-radius:26px;display:grid;place-items:center;transform:rotate(-3deg)}
+.type-detail .td-icon svg{width:43px;height:43px}
+.type-detail .td-nick{text-align:center;font-family:"Mochiy Pop One","Jua","Zen Maru Gothic","Noto Sans KR",sans-serif;font-size:clamp(23px,6vw,30px);margin-top:12px;line-height:1.45}
+.type-detail .td-spec{text-align:center;font-weight:900;color:#4a3566;margin-top:8px;line-height:1.75}
+.guess-box{margin-top:26px;border:3px dashed #e8a100;border-radius:20px;padding:18px;background:#fff6d6;text-align:center;line-height:1.8}
+.guess-box h3{margin:0 0 6px;font-size:19px;font-weight:900}
+.guess-box p{margin:0;color:#6b4e00;font-size:14.5px;font-weight:700}
+.guess-box .guess-text{margin:14px 0 0;text-align:left;white-space:pre-wrap;word-break:break-word;border:2.5px solid var(--line);border-radius:14px;padding:13px 15px;background:#fff;font-size:15px;line-height:1.8;font-weight:900}
+.guess-copy{margin-top:14px;width:100%}
+footer{text-align:center;color:#33224d;font-size:13px;line-height:1.9;margin-top:38px;font-weight:700}
+.toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,20px);z-index:60;opacity:0;pointer-events:none;background:#33224d;color:#fff;border:2.5px solid #fff;font-weight:900;font-size:16px;padding:14px 26px;border-radius:999px;box-shadow:0 14px 40px rgba(51,34,77,.45);transition:opacity .25s,transform .25s;max-width:calc(100vw - 36px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){.hero{border-radius:20px}.manual{padding-left:18px;padding-right:18px}.manual-preview{padding-left:16px;padding-right:16px}.manual-preview li{font-size:15.5px;gap:10px}.manual-preview li small{font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---------- Korean rounded typography ---------- */
+html[lang="ko"] body{font-family:"Noto Sans KR","Noto Sans KR",sans-serif}
+html[lang="ko"] h1,html[lang="ko"] .nickname,html[lang="ko"] .list-head h2,html[lang="ko"] .type-detail .td-nick,
+html[lang="ko"] .pop,html[lang="ko"] h2.q-text,html[lang="ko"] .start-btn,html[lang="ko"] .share-btn,
+html[lang="ko"] .sub-btn,html[lang="ko"] .action-btn,html[lang="ko"] .back-btn,html[lang="ko"] .choice,
+html[lang="ko"] .lang-toggle button,html[lang="ko"] .type-cell .tn,html[lang="ko"] .compat .c-nick,
+html[lang="ko"] .toast,html[lang="ko"] .eyebrow span,html[lang="ko"] .q-tag,html[lang="ko"] .result-head .small,
+html[lang="ko"] .manual h3.sec,html[lang="ko"] .guess-box h3{font-family:"Jua","Noto Sans KR","Noto Sans KR",sans-serif;font-weight:400}
+html[lang="ko"] .sub-btn small,html[lang="ko"] .action-btn small{font-family:"Noto Sans KR","Noto Sans KR",sans-serif;font-weight:700}
+html[lang="ko"] .hero-art .ribbon-text{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;letter-spacing:1px}
+html[lang="ko"] .eyebrow span{letter-spacing:.04em}
+html[lang="ko"] .result-head .small{letter-spacing:.06em}
+html[lang="ko"] .manual .m-label{letter-spacing:.14em}
+html[lang="ko"] .manual h3.sec{letter-spacing:.05em}
+html[lang="ko"] .kv-item dt,html[lang="ko"] .compat .c-label,html[lang="ko"] .friend-compat .fc-title{letter-spacing:.03em}
+
+/* ============================================================
+   平成女児 × レトロPCデスクトップ (Heisei girl retro desktop)
+   window frames / bevel buttons / pixel deco / cursor
+   ============================================================ */
+body{font-weight:700;line-height:1.65}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+ background:
+  radial-gradient(220px 90px at 6% 97%,rgba(255,255,255,.75),transparent 70%),
+  radial-gradient(300px 120px at 96% 99%,rgba(255,255,255,.7),transparent 70%),
+  radial-gradient(160px 70px at 88% 6%,rgba(255,255,255,.5),transparent 70%),
+  radial-gradient(180px 80px at 4% 30%,rgba(255,255,255,.4),transparent 70%),
+  linear-gradient(180deg,transparent 93%,rgba(122,199,79,.38) 100%)}
+.wrap{z-index:1}
+
+/* --- line breaks: phrase-safe, no orphans, no overflow --- */
+.ph{display:inline-block;max-width:100%}
+h1{white-space:normal;text-wrap:balance}
+.lead,.spec,.list-head p,.share-note,.start-sub,.quiz-hint,.guess-box p,.pr-card p,
+.kv-item dd,.traits li,.compat .c-why,.today,.friend-banner,.friend-compat,
+.steps p,.type-detail .td-spec,.guess-text,footer{text-wrap:pretty;overflow-wrap:break-word;line-break:strict}
+.nickname,.list-head h2,.type-detail .td-nick,h2.q-text,.compat .c-nick,
+.type-cell .tn,.manual h3.sec,.guess-box h3,.pr-card h3,.friend-compat .fc-main{text-wrap:balance;overflow-wrap:break-word;line-break:strict}
+button,.chip,.eyebrow span,.q-tag,.result-head .small,.toast{text-wrap:balance}
+.chip{white-space:nowrap}
+.eyebrow span{letter-spacing:.06em;max-width:100%}
+.manual .m-label{letter-spacing:.18em}
+.manual-preview li{flex-wrap:wrap}
+.manual-preview li>span:nth-child(2){white-space:nowrap}
+.manual-preview li small{white-space:nowrap}
+.axis-labels{flex-wrap:wrap}
+.type-cell .tn{min-height:2.9em;display:flex;align-items:center;justify-content:center}
+html[lang="ko"] body{font-family:"Noto Sans KR",sans-serif;font-weight:700;word-break:keep-all;overflow-wrap:break-word}
+html[lang="ko"] button,html[lang="ko"] .kv-item dd,html[lang="ko"] .traits li,
+html[lang="ko"] .compat .c-why,html[lang="ko"] .spec,html[lang="ko"] .lead,
+html[lang="ko"] footer,html[lang="ko"] .axis-labels{word-break:keep-all;overflow-wrap:break-word}
+html[lang="ko"] .axis-labels{font-size:13.5px}
+html[lang="ko"] .manual-preview li small,html[lang="ko"] .steps p small,
+html[lang="ko"] .sub-btn small,html[lang="ko"] .kv-item dd small,
+html[lang="ko"] .pr-card p,html[lang="ko"] .guess-box p,html[lang="ko"] footer,
+html[lang="ko"] .share-note,html[lang="ko"] .start-sub,html[lang="ko"] .quiz-hint{
+ font-family:"Noto Sans KR",sans-serif;font-weight:700}
+html[lang="ko"] h1,html[lang="ko"] .nickname,html[lang="ko"] .start-btn{word-break:keep-all}
+html[lang="ko"] .ph{margin-right:.26em}
+html[lang="ko"] .ph:last-child{margin-right:0}
+
+/* --- desktop shortcut icons --- */
+.desktop-icons{display:flex;gap:6px;margin:2px 0 12px;padding:0 2px}
+.desk-icon{display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:none;
+ padding:6px 4px;border-radius:10px;min-width:64px;flex:0 1 auto}
+.desk-icon:active{background:rgba(255,255,255,.35)}
+.di-art{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;
+ border:2.5px solid #fff;box-shadow:2px 3px 0 rgba(51,34,77,.35),inset 2px 2px 0 rgba(255,255,255,.55)}
+.di-art svg{width:30px;height:30px;filter:drop-shadow(1.5px 1.5px 0 rgba(51,34,77,.25))}
+.di-pink{background:linear-gradient(160deg,#ffb3d4,#ff7ab8)}
+.di-yellow{background:linear-gradient(160deg,#ffeeb0,#ffd94d)}
+.di-lav{background:linear-gradient(160deg,#d9c8ff,#9b7ff0)}
+.di-sky{background:linear-gradient(160deg,#a8e0ff,#4db8f0)}
+.di-label{font-size:11.5px;font-weight:900;color:#fff;letter-spacing:.02em;line-height:1.25;text-align:center;
+ text-shadow:1.5px 1.5px 0 rgba(51,34,77,.65),-1px 0 0 rgba(51,34,77,.35),0 -1px 0 rgba(51,34,77,.35);word-break:keep-all}
+html[lang="ko"] .di-label{font-family:"Jua","Noto Sans KR",sans-serif;font-size:12.5px}
+
+/* --- window frames with title bars --- */
+.hero{border:3px solid #6d3df0;border-radius:16px;box-shadow:6px 7px 0 rgba(109,61,240,.4),0 22px 40px -18px rgba(51,34,77,.55)}
+.winbar{position:relative}
+.winbar::before{content:attr(data-win);position:absolute;top:8px;left:8px;right:8px;height:33px;z-index:2;
+ display:flex;align-items:center;padding:0 86px 0 13px;border-radius:8px;
+ background:linear-gradient(90deg,#f43f8e,#9b7ff0 72%,#63c7f7);
+ color:#fff;font-size:13.5px;font-weight:900;letter-spacing:.07em;text-align:left;white-space:nowrap;overflow:hidden;
+ box-shadow:inset 2px 2px 0 rgba(255,255,255,.55),inset -2px -2px 0 rgba(51,34,77,.28)}
+.win-controls{position:absolute;top:12px;right:13px;z-index:3;display:flex;gap:5px}
+.win-btn{width:30px;height:24px;min-height:24px;padding:0;border-radius:5px;background:#f3e8ff;
+ color:#5b21b6;font-size:13px;font-weight:900;line-height:1;border:2px solid #fff;
+ box-shadow:inset 1.5px 1.5px 0 #fff,inset -1.5px -1.5px 0 #b79ced;display:grid;place-items:center}
+.win-btn:active{transform:translateY(1px);box-shadow:inset -1.5px -1.5px 0 #fff,inset 1.5px 1.5px 0 #b79ced}
+body.win-max .wrap{max-width:920px}
+.traits li{text-align:left}
+.trait-text{flex:1 1 auto;min-width:0;text-align:left;overflow-wrap:break-word;line-break:strict}
+.choice>span:last-child{min-width:0;text-align:left}
+.axis-labels span{flex:1 1 0;min-width:0}
+.axis-labels span:last-child{text-align:right}
+.manual,.q-card,.type-detail,.guess-box{text-align:left}
+html[lang="ko"] .winbar::before{font-family:"Jua","Noto Sans KR",sans-serif;font-size:14.5px;letter-spacing:.03em}
+.steps,.q-card,.manual,.pr-slot,.guess-box,.type-detail{
+ background:#fffafd;border:3px solid #8b6fe8;border-radius:15px;
+ box-shadow:inset 2px 2px 0 #fff,inset -3px -3px 0 #ecd9ff,6px 7px 0 rgba(109,61,240,.28)}
+.steps{padding-top:50px}.q-card{padding-top:58px}.manual{padding-top:58px}
+.pr-slot{padding-top:56px}.guess-box{padding-top:56px}.type-detail{padding-top:56px}
+.manual-preview{border-radius:15px;box-shadow:inset 2px 2px 0 #fff,inset -3px -3px 0 #ffd1e6,6px 7px 0 rgba(216,27,116,.25)}
+.friend-banner,.friend-compat{border-radius:14px;box-shadow:inset 2px 2px 0 #fff,inset -3px -3px 0 #d9c8ff,5px 6px 0 rgba(109,61,240,.25)}
+.result-girl,.type-detail .td-girl{border-radius:14px;border-color:#6d3df0;box-shadow:5px 6px 0 rgba(109,61,240,.35)}
+.compat .c,.kv-item,.traits li,.today{border-radius:12px;box-shadow:inset 2px 2px 0 rgba(255,255,255,.8),inset -2px -2px 0 rgba(183,156,237,.35)}
+.type-cell{border-radius:13px;border-color:#8b6fe8;
+ background:linear-gradient(180deg,#ffe3f1 0 24px,#fff 24px);
+ box-shadow:inset 2px 2px 0 #fff,inset -2px -2px 0 #ecd9ff,4px 5px 0 rgba(109,61,240,.25);padding-top:34px}
+.type-cell.sel{background:linear-gradient(180deg,#ffb3d4 0 24px,#fff0f7 24px)}
+.type-cell .tc-girl{border-radius:9px}
+.compat .c-girl{border-radius:11px}
+
+/* --- beveled OK/Cancel-style buttons --- */
+.start-btn,.share-btn{border-radius:16px;border:3px solid #7a1049;
+ box-shadow:inset 3px 3px 0 rgba(255,255,255,.65),inset -3px -4px 0 rgba(122,16,73,.45),0 6px 0 #7a1049,0 18px 34px -12px rgba(216,27,116,.6)}
+.start-btn:active,.share-btn:active{transform:translateY(4px);
+ box-shadow:inset -3px -3px 0 rgba(255,255,255,.5),inset 3px 4px 0 rgba(122,16,73,.5),0 2px 0 #7a1049}
+.share-btn{border-color:#33224d;box-shadow:inset 3px 3px 0 rgba(255,255,255,.4),inset -3px -4px 0 rgba(0,0,0,.6),0 6px 0 #6d3df0,0 18px 32px -14px rgba(51,34,77,.55)}
+.choice,.sub-btn,.action-btn,.back-btn{border-radius:13px;border-color:#8b6fe8;
+ box-shadow:inset 2.5px 2.5px 0 #fff,inset -2.5px -3px 0 #e3d5ff,0 4px 0 #b79ced}
+.choice:active,.sub-btn:active,.action-btn:active,.back-btn:active{transform:translateY(3px);
+ box-shadow:inset -2.5px -2.5px 0 #fff,inset 2.5px 3px 0 #d9c8ff,0 1px 0 #b79ced}
+.choice .key,.steps .n{border-radius:9px;box-shadow:inset 2px 2px 0 rgba(255,255,255,.6),inset -2px -2px 0 rgba(51,34,77,.3)}
+.lang-toggle{border-radius:11px;border-color:#8b6fe8;box-shadow:inset 2px 2px 0 #fff,inset -2px -2px 0 #e3d5ff,3px 4px 0 rgba(109,61,240,.3)}
+.lang-toggle button{border-radius:8px}
+.sound-btn{border-radius:11px;border-color:#8b6fe8;box-shadow:inset 2px 2px 0 #fff,inset -2px -2px 0 #e3d5ff,3px 4px 0 rgba(109,61,240,.3)}
+.sound-btn:active{transform:translateY(2px)}
+.chip{border-radius:9px;border-color:#8b6fe8;box-shadow:inset 2px 2px 0 #fff,inset -2px -2px 0 #e3d5ff,3px 3px 0 rgba(109,61,240,.28)}
+.eyebrow span,.result-head .small{background:linear-gradient(90deg,#f43f8e,#9b7ff0);border-radius:9px;
+ box-shadow:inset 2px 2px 0 rgba(255,255,255,.55),inset -2px -2px 0 rgba(51,34,77,.3),3px 4px 0 rgba(51,34,77,.3)}
+.q-tag{border-radius:8px}
+.toast{border-radius:13px;background:linear-gradient(180deg,#4a3566,#33224d);
+ box-shadow:inset 2px 2px 0 rgba(255,255,255,.35),0 14px 40px rgba(51,34,77,.45)}
+.deco-row{text-align:center;color:#fff;font-size:17px;letter-spacing:.7em;margin:34px 0 0;
+ text-shadow:2px 2px 0 rgba(216,27,116,.55)}
+footer{margin-top:10px}
+
+/* --- segmented loading-bar progress --- */
+.progress{height:23px;border-radius:8px;border:3px solid #6d3df0;background:#fff;
+ box-shadow:inset 2px 2px 0 #d9c8ff,inset -2px -2px 0 #fff}
+.progress>div{border-radius:0;background:repeating-linear-gradient(90deg,#f43f8e 0 15px,#fff 15px 19px)}
+.axis-bar{height:19px;border-radius:7px;border-color:#8b6fe8;background:#e8f5ff;box-shadow:inset 2px 2px 0 rgba(109,61,240,.25)}
+.axis-bar .fill{background:repeating-linear-gradient(90deg,#ff5da2 0 13px,#ffe3f1 13px 17px)}
+
+/* --- loading dialog (result reveal) --- */
+.loading-overlay{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:22px;
+ background:rgba(51,34,77,.38)}
+.loading-box{width:min(380px,100%);background:#fdf2f8;border:3px solid #8b6fe8;border-radius:15px;
+ padding:62px 22px 20px;box-shadow:inset 2px 2px 0 #fff,inset -3px -3px 0 #ecd9ff,8px 9px 0 rgba(51,34,77,.4);
+ animation:dialogPop .22s ease both}
+@keyframes dialogPop{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:none}}
+.loading-text{text-align:center;font-size:17px;font-weight:900;margin:0 0 16px}
+html[lang="ko"] .loading-text{font-family:"Jua","Noto Sans KR",sans-serif;font-size:19px}
+.loading-bar{height:24px;border:3px solid #6d3df0;border-radius:7px;background:#fff;overflow:hidden;
+ box-shadow:inset 2px 2px 0 #d9c8ff}
+.loading-fill{height:100%;width:0;background:repeating-linear-gradient(90deg,#3b4fd8 0 15px,#fff 15px 19px)}
+.loading-fill.run{animation:loadFill .95s steps(14) forwards}
+@keyframes loadFill{from{width:0}to{width:100%}}
+.loading-btns{display:flex;gap:12px;justify-content:center;margin-top:20px}
+.bevel-btn{min-width:104px;padding:9px 18px;border-radius:9px;background:#f3e8ff;border:2.5px solid #8b6fe8;
+ font-weight:900;font-size:15px;box-shadow:inset 2.5px 2.5px 0 #fff,inset -2.5px -3px 0 #c9b3f5,0 3px 0 #b79ced}
+.bevel-btn:active:not(:disabled){transform:translateY(2px);box-shadow:inset -2.5px -2.5px 0 #fff,inset 2.5px 3px 0 #c9b3f5,0 1px 0 #b79ced}
+.bevel-btn:disabled{color:#a08fc4;background:#efe9f7}
+
+/* --- retro arrow cursor: hover (desktop) + tap pop (all) --- */
+@media(hover:hover) and (pointer:fine){
+ body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='30' viewBox='0 0 26 30'%3E%3Cpath d='M4 2 L21 13 L13.5 14.5 L17 23 L12.5 25 L9 16.5 L4 21 Z' fill='%23ffffff' stroke='%23d81b74' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2,auto}
+ button,a,.type-cell,.desk-icon{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='32' viewBox='0 0 26 30'%3E%3Cpath d='M4 2 L21 13 L13.5 14.5 L17 23 L12.5 25 L9 16.5 L4 21 Z' fill='%23ff5da2' stroke='%23ffffff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2,pointer}
+}
+.cursor-pop{position:fixed;z-index:95;pointer-events:none;width:30px;height:34px;margin:-3px 0 0 -5px;
+ animation:cursorPop .62s ease-out forwards}
+.cursor-pop svg{width:100%;height:100%;filter:drop-shadow(2px 2px 0 rgba(51,34,77,.35))}
+@keyframes cursorPop{0%{opacity:0;transform:scale(.4) rotate(-14deg)}22%{opacity:1;transform:scale(1.15) rotate(4deg)}
+ 45%{transform:scale(.94) rotate(0)}100%{opacity:0;transform:scale(1) translateY(-9px)}}
+.cursor-spark{position:fixed;z-index:94;pointer-events:none;font-size:15px;line-height:1;font-weight:900;
+ text-shadow:1.5px 1.5px 0 rgba(51,34,77,.4);animation:sparkFly .62s ease-out forwards}
+@keyframes sparkFly{0%{opacity:1;transform:translate(-50%,-50%) scale(.5)}
+ 100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.15) rotate(40deg)}}
+@media(prefers-reduced-motion:reduce){.cursor-pop,.cursor-spark{display:none}}
+
+/* --- girl frame deco: type-matched stickers fully inside the frame --- */
+.girl-frame{position:relative;overflow:hidden}
+.girl-deco{position:absolute;inset:0;pointer-events:none;z-index:2}
+.girl-deco i{position:absolute;display:block;aspect-ratio:1;
+ filter:drop-shadow(1.5px 1.5px 0 rgba(255,255,255,.9)) drop-shadow(-1px -1px 0 rgba(255,255,255,.65))}
+.girl-deco svg{width:100%;height:100%;display:block}
+.gd1{left:3.5%;top:4.5%;width:12.5%}
+.gd2{right:3.5%;top:5.5%;width:11%}
+.gd3{left:4%;bottom:5%;width:10.5%}
+.gd4{right:4%;bottom:4.5%;width:12%}
+.gd5{left:44%;top:2.5%;width:8.5%}
+.type-cell .tc-frame{display:block;border-radius:10px;padding:5.5%;background:var(--tbg,#ffe3f1)}
+.type-cell .tc-frame .tc-girl{border-radius:7px}
+.result-girl{padding:13px}
+.result-girl img{border-radius:10px}
+.type-detail .td-girl{padding:12px;background:var(--tbg,#efe9ff)}
+.type-detail .td-girl img{border-radius:10px}
+.compat .c-frame{position:relative;display:block;width:104px;height:104px;margin:10px auto 4px;
+ border-radius:14px;overflow:hidden;padding:7px;background:var(--tbg,#ffe3f1)}
+.compat .c-frame .c-girl{width:100%;height:100%;margin:0;border-radius:9px}
+.compat .c-frame .gd1,.compat .c-frame .gd4{width:20%}
+.compat .c-frame .gd2,.compat .c-frame .gd3,.compat .c-frame .gd5{display:none}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="toolbar">
+  <div class="lang-toggle" role="group" aria-label="Language / 언어"><button type="button" id="lang-ja">日本語</button><button type="button" id="lang-ko">한국어</button></div>
+  <button type="button" class="sound-btn" id="sound-btn" aria-label="音をオフにする">🔊</button>
+</div>
+
+  <nav class="desktop-icons" aria-label="ショートカット">
+    <button type="button" class="desk-icon" id="desk-start"><span class="di-art di-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6z" fill="#fff"/><path d="M15 2v5h5" fill="#ffd1e6"/><path d="M12 17.5s-3.4-2-3.4-4.2c0-1.2.9-2 1.9-2 .6 0 1.2.3 1.5.8.3-.5.9-.8 1.5-.8 1 0 1.9.8 1.9 2 0 2.2-3.4 4.2-3.4 4.2z" fill="#ff5da2"/></svg></span><span class="di-label" data-i18n="desk1">トリセツ.exe</span></button>
+    <button type="button" class="desk-icon" id="desk-types"><span class="di-art di-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" fill="#ffc91f"/><path d="M2 9h20v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" fill="#ffe27a"/><path d="M12 18s-2.8-1.7-2.8-3.5c0-1 .8-1.7 1.6-1.7.5 0 1 .3 1.2.7.2-.4.7-.7 1.2-.7.8 0 1.6.7 1.6 1.7 0 1.8-2.8 3.5-2.8 3.5z" fill="#ff5da2"/></svg></span><span class="di-label" data-i18n="desk2">タイプ一覧</span></button>
+    <button type="button" class="desk-icon" id="desk-guess"><span class="di-art di-lav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.2 6 20.4 7.3 13.7l-5-4.7 6.8-.8z" fill="#ffc91f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span><span class="di-label" data-i18n="desk3">ともだち予想</span></button>
+    <button type="button" class="desk-icon" id="desk-sound"><span class="di-art di-sky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.8" fill="#fff"/><circle cx="16.5" cy="16" r="2.8" fill="#ffd1e6"/></svg></span><span class="di-label" data-i18n="desk4">おと</span></button>
+  </nav>
+<section id="screen-title">
+
+  <figure class="hero">
+    <svg class="hero-art" viewBox="0 0 960 660" role="img" aria-label="トリセツ あなたの取扱説明書診断。着物ストリート、ゴシックロリータ、Y2Kストリートと、ファッションの違う3人の女の子がパソコンのウィンドウの前に並ぶイラスト">
+      <defs>
+        <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#4db8f0"/><stop offset="1" stop-color="#8fd8fb"/>
+        </linearGradient>
+        <linearGradient id="win-grad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffb3d4"/><stop offset=".55" stop-color="#ff8fc0"/><stop offset="1" stop-color="#ffe9a8"/>
+        </linearGradient>
+        <linearGradient id="logo-grad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ff9ec7"/><stop offset=".5" stop-color="#ff5da2"/><stop offset="1" stop-color="#e91e63"/>
+        </linearGradient>
+        <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+          <path d="M34 0H0v34" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="1.6"/>
+        </pattern>
+        <pattern id="halftone" width="17" height="17" patternUnits="userSpaceOnUse">
+          <circle cx="4" cy="4" r="3.4" fill="#ffffff" fill-opacity=".38"/>
+        </pattern>
+        <clipPath id="logo-clip">
+          <text class="logo-text" x="480" y="160" text-anchor="middle"><tspan rotate="-4">ト</tspan><tspan rotate="3" dy="-13">リ</tspan><tspan rotate="-2" dy="11">セ</tspan><tspan rotate="5" dy="-17" font-size="168">ツ</tspan></text>
+        </clipPath>
+        <clipPath id="win-clip"><rect x="66" y="228" width="828" height="394" rx="30"/></clipPath>
+        <path id="heart" d="M0 16C-24 0-36-13-36-27c0-13 10-21 20-21 7 0 13 4 16 10 3-6 9-10 16-10 10 0 20 8 20 21 0 14-12 27-36 43z"/>
+        <path id="sparkle" d="M0-20c3 13 7 17 20 20-13 3-17 7-20 20-3-13-7-17-20-20 13-3 17-7 20-20z"/>
+        <path id="star" d="M0-22l6.5 13.5L21-6l-10.5 10L13 19 0 12l-13 7 2.5-15L-21-6l14.5-2.5z"/>
+        <g id="flower">
+          <circle cx="0" cy="-9" r="7"/><circle cx="8.6" cy="-2.8" r="7"/><circle cx="5.3" cy="7.3" r="7"/><circle cx="-5.3" cy="7.3" r="7"/><circle cx="-8.6" cy="-2.8" r="7"/>
+          <circle cx="0" cy="0" r="4.6" fill="#ffc91f"/>
+        </g>
+        <g id="bow">
+          <path d="M0 0-30-16q-8 16 0 32z"/><path d="M0 0l30-16q8 16 0 32z"/><circle cx="0" cy="0" r="8.5"/>
+        </g>
+      </defs>
+
+      <rect width="960" height="660" fill="url(#bg-grad)"/>
+      <rect width="960" height="660" fill="url(#grid)"/>
+      <use href="#heart" transform="translate(66 62) scale(.62)" fill="#ff7ab8"/>
+      <use href="#star" transform="translate(902 128) scale(.8)" fill="#ffc91f"/>
+      <use href="#sparkle" transform="translate(120 168) scale(.8)" fill="#ffffff"/>
+      <use href="#heart" transform="translate(892 52) scale(.5)" fill="#9b7ff0"/>
+      <circle cx="858" cy="196" r="7" fill="#ff5da2"/><circle cx="92" cy="222" r="6" fill="#ffc91f"/>
+
+<!-- retro PC window with redrawn trio illustration -->
+      <image href="assets/trio-girls.webp" x="66" y="260" width="828" height="362" preserveAspectRatio="xMidYMin slice" clip-path="url(#win-clip)"/>
+      <path d="M66 258a30 30 0 0 1 30-30h768a30 30 0 0 1 30 30v16H66z" fill="#9b7ff0"/>
+      <circle cx="104" cy="251" r="8" fill="#ff5da2"/><circle cx="134" cy="251" r="8" fill="#ffc91f"/><circle cx="164" cy="251" r="8" fill="#63c7f7"/>
+      <rect x="828" y="236" width="42" height="32" rx="9" fill="#ffffff"/>
+      <path d="M840 244l18 16M858 244l-18 16" stroke="#d81b74" stroke-width="5" stroke-linecap="round"/>
+      <rect x="66" y="228" width="828" height="394" rx="30" fill="none" stroke="#ffffff" stroke-width="6"/>
+
+            <!-- clouds -->
+      <g fill="#ffffff">
+        <circle cx="18" cy="652" r="52"/><circle cx="86" cy="636" r="44"/><circle cx="152" cy="654" r="40"/>
+        <circle cx="942" cy="652" r="52"/><circle cx="874" cy="636" r="44"/><circle cx="808" cy="654" r="40"/>
+      </g>
+      <g fill="#d9c8ff">
+        <circle cx="40" cy="666" r="42"/><circle cx="920" cy="666" r="42"/>
+      </g>
+      <use href="#heart" transform="translate(84 638) scale(.5)" fill="#ff9ec7"/>
+      <use href="#star" transform="translate(882 636) scale(.7)" fill="#ffc91f"/>
+
+      <!-- logo: chunky hand-lettered sticker treatment -->
+      <g aria-hidden="true">
+        <text class="logo-text" x="480" y="160" text-anchor="middle" transform="translate(10 13)" fill="#6d3df0" stroke="#6d3df0" stroke-width="36"><tspan rotate="-4">ト</tspan><tspan rotate="3" dy="-13">リ</tspan><tspan rotate="-2" dy="11">セ</tspan><tspan rotate="5" dy="-17" font-size="168">ツ</tspan></text>
+        <text class="logo-text" x="480" y="160" text-anchor="middle" transform="translate(-6 7)" fill="#ffc91f" stroke="#ffc91f" stroke-width="32"><tspan rotate="-4">ト</tspan><tspan rotate="3" dy="-13">リ</tspan><tspan rotate="-2" dy="11">セ</tspan><tspan rotate="5" dy="-17" font-size="168">ツ</tspan></text>
+        <text class="logo-text" x="480" y="160" text-anchor="middle" fill="#ffffff" stroke="#ffffff" stroke-width="30"><tspan rotate="-4">ト</tspan><tspan rotate="3" dy="-13">リ</tspan><tspan rotate="-2" dy="11">セ</tspan><tspan rotate="5" dy="-17" font-size="168">ツ</tspan></text>
+        <text class="logo-text" x="480" y="160" text-anchor="middle" fill="url(#logo-grad)" stroke="#c2185b" stroke-width="3"><tspan rotate="-4">ト</tspan><tspan rotate="3" dy="-13">リ</tspan><tspan rotate="-2" dy="11">セ</tspan><tspan rotate="5" dy="-17" font-size="168">ツ</tspan></text>
+        <rect x="180" y="96" width="600" height="82" fill="url(#halftone)" clip-path="url(#logo-clip)"/>
+        <use href="#star" transform="translate(176 62) scale(1.05)" fill="#ffc91f" stroke="#ffffff" stroke-width="3"/>
+        <use href="#heart" transform="translate(792 66) scale(.78)" fill="#ff5da2" stroke="#ffffff" stroke-width="4"/>
+        <use href="#sparkle" transform="translate(816 138) scale(.85)" fill="#ffffff"/>
+        <path d="M292 184q188 30 380-6" fill="none" stroke="#ffffff" stroke-width="19" stroke-linecap="round"/>
+        <path d="M292 184q188 30 380-6" fill="none" stroke="#ffc91f" stroke-width="11" stroke-linecap="round"/>
+      </g>
+
+      <!-- subtitle ribbon -->
+      <g transform="rotate(-2 480 218)" aria-hidden="true">
+        <path d="M252 198l-34 20 34 20zM708 198l34 20-34 20z" fill="#8b6fe8"/>
+        <rect x="252" y="194" width="456" height="48" rx="24" fill="#9b7ff0" stroke="#ffffff" stroke-width="4.5"/>
+        <text class="ribbon-text" id="ribbon-text" x="480" y="228" text-anchor="middle" fill="#ffffff">あなたの取扱説明書診断</text>
+        <use href="#sparkle" transform="translate(282 218) scale(.55)" fill="#ffc91f"/>
+        <use href="#heart" transform="translate(680 226) scale(.42)" fill="#ff9ec7"/>
+      </g>
+    </svg>
+  </figure>
+
+  <p class="eyebrow"><span data-i18n="eyebrow">10問で、あなたの取扱説明書ができます</span></p>
+  <h1 data-i18n-html="h1">あなたの<span class="hl">取扱説明書</span>診断</h1>
+  <p class="lead" data-i18n-html="lead">いつもの日常のクセを<strong>10問</strong>聞くだけ。あなたを上手に扱うための説明書が完成します。できたら、友達や恋人に見せてみてください。</p>
+
+  <div class="manual-preview" id="manual-preview" data-label="取扱説明書に書かれること">
+    <ul>
+      <li><span class="mp-ic" style="background:var(--butter-bg)"><svg viewBox="0 0 24 24" fill="none" stroke="#d99400" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span><span data-i18n="mp1">充電方法</span><small data-i18n="mp1s">元気の回復のしかた</small></li>
+      <li><span class="mp-ic" style="background:var(--pink-bg)"><svg viewBox="0 0 24 24" fill="#ff5da2"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.2 3.6 3.6 6.7C19.5 16.4 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg></span><span data-i18n="mp2">喜ぶ言葉</span><small data-i18n="mp2s">言われると嬉しい一言</small></li>
+      <li><span class="mp-ic" style="background:var(--lav-bg)"><svg viewBox="0 0 24 24" fill="none" stroke="#7c5ce0" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.5 5.5l13 13"/></svg></span><span data-i18n="mp3">地雷・NG行動</span><small data-i18n="mp3s">これだけはやめて</small></li>
+      <li><span class="mp-ic" style="background:var(--sky-bg)"><svg viewBox="0 0 24 24" fill="none" stroke="#2196e8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.2-1 2.1h-5c0-.9-.3-1.6-1-2.1A6 6 0 0 1 12 3z"/></svg></span><span data-i18n="mp4">上手な扱い方のコツ</span><small data-i18n="mp4s">周りへのお願い</small></li>
+    </ul>
+  </div>
+
+  <div class="chips"><span class="chip" data-i18n-html="chip1"><b>10</b> 問</span><span class="chip" data-i18n-html="chip2"><b>8</b> タイプ</span><span class="chip" data-i18n-html="chip3">約 <b>1</b> 分</span><span class="chip" data-i18n-html="chip4">登録 <b>不要</b></span></div>
+  <div class="friend-banner" id="friend-banner" hidden></div>
+  <button class="start-btn" id="start-btn" type="button" data-i18n="startBtn">説明書をつくる ▶</button>
+  <p class="start-sub" data-i18n-html="startSub">二択です。考え込むより、直感で選ぶ方が当たります。</p>
+
+  <div class="steps winbar" data-win-key="winSteps" aria-label="遊び方">
+    <div><span class="n" style="background:var(--coral)">1</span><p data-i18n-html="step1">10問に直感で答える<small>休みの日、旅行、買い物…いつもの場面ばかり</small></p></div>
+    <div><span class="n" style="background:var(--mint)">2</span><p data-i18n-html="step2">あなたの取扱説明書が完成<small>充電方法から地雷まで、まるっと分かる</small></p></div>
+    <div><span class="n" style="background:var(--sky)">3</span><p data-i18n-html="step3">友達・恋人に見せる<small>「私、こう扱ってね」と送るのが楽しい</small></p></div>
+  </div>
+
+  <div class="sub-actions">
+    <button class="sub-btn" id="open-types-btn" type="button" data-i18n-html="openTypes">8タイプ一覧<small>あの人はどのタイプ？</small></button>
+    <button class="sub-btn" id="open-guess-btn" type="button" data-i18n-html="openGuess">友達のタイプを予想する<small>挑戦文をコピーして送ろう</small></button>
+  </div>
+
+  <!-- 広告枠① トップ画面下部（小）: 忍者AdMaxのPC/SP切替・非同期タグを、下の .ad-box の中身と置き換えて貼り付けてください -->
+  <aside class="ad-slot ad-slot-top" aria-label="広告">
+    <span class="ad-label" data-i18n="adLabel">広告</span>
+    <!-- 忍者AdMax tag here (top) -->
+    <div class="ad-box"><span data-i18n="adPlaceholder">広告スペース</span></div>
+  </aside>
+</section>
+
+<section id="screen-quiz" hidden>
+  <div class="quiz-top">
+    <button class="back-btn" id="back-btn" type="button" data-i18n="back">← 前の質問</button>
+    <button class="back-btn" id="quiz-home-btn" type="button" data-i18n="homeBtn">⌂ トップへ</button>
+    <div class="q-count"><span class="cur" id="q-cur">1</span><span class="tot"> / 10</span></div>
+  </div>
+  <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progress-bar"><div id="progress-fill"></div></div>
+  <div class="q-cheer" id="q-cheer"></div>
+  <div class="q-card winbar" data-win-key="winQuiz" id="q-body">
+    <span class="q-tag" id="q-tag">休みの日</span>
+    <h2 class="q-text" id="q-text"></h2>
+    <div class="choices" id="choices"></div>
+    <p class="quiz-hint" data-i18n="quizHint">キーボードの 1・2 でも選べます</p>
+  </div>
+</section>
+
+<section id="screen-result" hidden>
+  <div class="quiz-top"><button class="back-btn" id="result-home-btn" type="button" data-i18n="homeBtn">⌂ トップへ</button></div>
+  <div class="result-head"><span class="small" data-i18n="resultDone">取扱説明書、完成しました</span></div>
+  <a class="share-btn" id="share-btn" href="https://x.com/intent/post" rel="noopener"><span class="x-mark" aria-hidden="true">𝕏</span><span data-i18n="shareBtn">結果をXでシェアする</span></a>
+  <p class="share-note" data-i18n-html="shareNote">「みんなはどう扱われたい？」と聞く文面が入ります。「当たってる」「地雷が一緒」のひとことを添えると盛り上がります。</p>
+
+  <article class="manual winbar" data-win-key="winManual" id="manual" aria-label="あなたの取扱説明書">
+    <p class="m-label" data-i18n="mLabel">あなたの取扱説明書</p>
+    <figure class="result-girl girl-frame" style="margin-left:auto;margin-right:auto"><img id="result-girl-img" src="assets/girl-kanji.webp" alt=""><span class="girl-deco" id="result-deco" aria-hidden="true"></span></figure>
+    <h2 class="nickname" id="nickname"></h2>
+    <p class="spec" id="spec"></p>
+
+    <h3 class="sec" data-i18n="secBasic">基本の扱い方</h3>
+    <dl class="kv" id="kv"></dl>
+
+    <h3 class="sec" data-i18n="secTraits">当てはまりチェック</h3>
+    <ul class="traits" id="traits"></ul>
+
+    <h3 class="sec" data-i18n="secAxes">あなたの傾向</h3>
+    <div class="axes" id="axes"></div>
+
+    <h3 class="sec" data-i18n="secCompat">相性</h3>
+    <div class="compat">
+      <div class="c good"><div class="c-label" data-i18n="goodLabel">一緒にいて楽なタイプ</div><span class="c-frame girl-frame" id="good-frame"><img class="c-girl" id="good-girl" src="assets/girl-jiyujin.webp" alt=""><span class="girl-deco" id="good-deco" aria-hidden="true"></span></span><div class="c-nick" id="good-nick"></div><div class="c-why" id="good-why"></div></div>
+      <div class="c bad"><div class="c-label" data-i18n="badLabel">ぶつかりやすいタイプ</div><span class="c-frame girl-frame" id="bad-frame"><img class="c-girl" id="bad-girl" src="assets/girl-tankyu.webp" alt=""><span class="girl-deco" id="bad-deco" aria-hidden="true"></span></span><div class="c-nick" id="bad-nick"></div><div class="c-why" id="bad-why"></div></div>
+    </div>
+
+    <div class="today" id="today"></div>
+    <p class="m-foot" data-i18n-html="mFoot"><b>#取扱説明書診断</b>　みんなはどう扱われたい？</p>
+  </article>
+
+  <div class="friend-compat" id="friend-compat" hidden></div>
+
+  <div class="action-row">
+    <button class="action-btn" id="copy-btn" type="button" data-i18n="copyBtn">結果文をコピー</button>
+    <button class="action-btn" id="download-btn" type="button" data-i18n="downloadBtn">カードを保存</button>
+    <button class="action-btn retry" id="retry-btn" type="button" data-i18n="retryBtn">もう一度診断する</button>
+  </div>
+  <div class="sub-actions">
+    <button class="sub-btn" id="result-types-btn" type="button" data-i18n-html="resultTypes">8タイプ一覧<small>友達のタイプと比べる</small></button>
+    <button class="sub-btn" id="result-guess-btn" type="button" data-i18n-html="resultGuess">友達のタイプを予想する<small>挑戦文をコピーして送ろう</small></button>
+  </div>
+
+  <!-- 広告枠② 結果画面・シェアボタン群の下（300×250想定）: 忍者AdMaxのPC/SP切替・非同期タグを、下の .ad-box の中身と置き換えて貼り付けてください -->
+  <aside class="ad-slot ad-slot-result" aria-label="広告">
+    <span class="ad-label" data-i18n="adLabel">広告</span>
+    <!-- 忍者AdMax tag here (result 300x250) -->
+    <div class="ad-box"><span data-i18n="adPlaceholder">広告スペース</span></div>
+  </aside>
+
+  <aside class="pr-slot winbar" data-win-key="winPr" aria-label="おすすめ枠">
+    <div class="pr-head"><span class="pr-badge">PR</span><span data-i18n="prHead">おすすめ枠</span></div>
+    <div class="pr-card">
+      <div class="pr-visual" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#d99400" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7s-4.5.2-4.5-2.3C7.5 2.4 12 2.6 12 7zM12 7s4.5.2 4.5-2.3C16.5 2.4 12 2.6 12 7z"/></svg></div>
+      <div><h3 data-i18n="prTitle">ごきげん充電グッズのおすすめ</h3>
+      <p data-i18n-html="prBody">好きな飲み物、入浴剤、ほっとする雑貨などを紹介する枠です。現在準備中です。</p></div>
+    </div>
+  </aside>
+</section>
+
+<section id="screen-types" hidden>
+  <div class="quiz-top"><button class="back-btn" id="types-back-btn" type="button" data-i18n="typesBack">← 戻る</button><button class="back-btn" id="types-home-btn" type="button" data-i18n="homeBtn">⌂ トップへ</button></div>
+  <div class="list-head">
+    <h2 data-i18n-html="typesH2"><span class="hl">8タイプ</span>一覧</h2>
+    <p data-i18n-html="typesLead">タップすると、そのタイプの説明書が見られます。友達や恋人はどのタイプ？<br>下の予想モードで、挑戦文を作って送ることもできます。</p>
+  </div>
+  <div class="type-grid" id="type-grid"></div>
+  <div class="type-detail winbar" data-win-key="winTypes" id="type-detail" hidden></div>
+  <div class="guess-box winbar" data-win-key="winGuess" id="guess-box">
+    <h3 data-i18n="guessTitle">友達のタイプを予想する</h3>
+    <p id="guess-hint">上の8タイプから「あの人はこれだ」と思うものを選んでください。挑戦文ができます。</p>
+    <div class="guess-text" id="guess-text" hidden></div>
+    <button class="action-btn guess-copy" id="guess-copy-btn" type="button" hidden data-i18n="guessCopy">挑戦文をコピーする</button>
+  </div>
+  <button class="start-btn" id="types-start-btn" type="button" data-i18n="typesStart">自分も診断する ▶</button>
+</section>
+
+<p class="deco-row" aria-hidden="true">♥ ★ ♥ ★ ♥</p>
+<footer data-i18n-html="footer">あなたの取扱説明書診断<br>※ 楽しむためのエンタメ診断です。結果はその日の気分で変わっても正常です。</footer>
+</main>
+<div class="loading-overlay" id="loading-overlay" hidden>
+  <div class="loading-box winbar" data-win-key="winManual" role="dialog" aria-modal="true" aria-label="Loading">
+    <p class="loading-text"><span data-i18n="loadingText">説明書を作成中…</span></p>
+    <div class="loading-bar"><div class="loading-fill" id="loading-fill"></div></div>
+    <div class="loading-btns"><button type="button" class="bevel-btn" disabled>OK</button><button type="button" class="bevel-btn" id="loading-cancel" data-i18n="loadingCancel">キャンセル</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+
+/* 質問10問：充電先(4)・決め方(3)・ペース(3) */
+var QUESTIONS=[
+ {axis:"energy",core:true,tag:"休みの日",text:"休みの日。元気が回復するのは、どっち？",
+  choices:[{t:"友達とワイワイ過ごす。笑うと充電される",v:"M"},{t:"一人でまったり過ごす。静けさが充電になる",v:"H"}]},
+ {axis:"pace",tag:"旅行の計画",text:"友達との旅行。計画はどっちが落ち着く？",
+  choices:[{t:"行き先もお店も決めて予約済み。決まってると安心",v:"P"},{t:"行き先だけ決めて、あとは現地の気分で",v:"N"}]},
+ {axis:"decide",tag:"プレゼント選び",text:"大事な人へのプレゼント。選びがちなのは？",
+  choices:[{t:"気持ちが伝わる、思い出に残るもの",v:"K"},{t:"実用的で長く使えるもの。外したくない",v:"R"}]},
+ {axis:"energy",tag:"グループLINE",text:"グループLINEが朝から大盛り上がり。あなたは？",
+  choices:[{t:"スタンプ連打で参戦。流れは作るもの",v:"M"},{t:"読んで楽しむ側。返信は必要なときだけ",v:"H"}]},
+ {axis:"pace",tag:"締切",text:"締切のある仕事や宿題。進め方は？",
+  choices:[{t:"早めに終わらせるか、計画通りに進める",v:"P"},{t:"直前になって、謎の集中力で仕上げる",v:"N"}]},
+ {axis:"decide",tag:"友達の相談",text:"友達が「仕事、辞めたいかも」と相談してきた。",
+  choices:[{t:"まず気持ちを受け止める。結論は急がせない",v:"K"},{t:"条件や次の選択肢を、一緒に整理してあげる",v:"R"}]},
+ {axis:"energy",tag:"週末の予定",text:"週末の予定を考えるとき、まず浮かぶのは？",
+  choices:[{t:"誰かと出かけたい。予定が入るとワクワクする",v:"M"},{t:"一人時間の確保。予定が詰まると少し疲れる",v:"H"}]},
+ {axis:"pace",tag:"部屋の片付け",text:"あなたの部屋やデスクの状態は？",
+  choices:[{t:"物の定位置が決まってないと落ち着かない",v:"P"},{t:"散らかって見えて、本人は全部把握してる（はず）",v:"N"}]},
+ {axis:"decide",tag:"買い物",text:"新しいスマホやイヤホンを買うとき、決め手は？",
+  choices:[{t:"デザインと「持ってる自分」のときめき",v:"K"},{t:"スペック・価格・口コミを比較して納得してから",v:"R"}]},
+ {axis:"energy",tag:"疲れた日の夜",text:"疲れた日の夜。回復する方法は？",
+  choices:[{t:"誰かと話す・ごはんに行く。人と会うと元気になる",v:"M"},{t:"家で一人、風呂と動画でゆっくり休む",v:"H"}]}
+];
+var AXES=[
+ {id:"energy",left:"M",right:"H",leftName:"みんなと一緒",rightName:"一人の時間"},
+ {id:"decide",left:"K",right:"R",leftName:"気持ちで決める",rightName:"理屈で決める"},
+ {id:"pace",left:"P",right:"N",leftName:"計画通り",rightName:"その場のノリ"}
+];
+
+function svg(inner,color){return '<svg viewBox="0 0 24 24" fill="none" stroke="'+color+'" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+inner+'</svg>';}
+var ICONS={
+ calendar:function(c){return svg('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M12 17.5s-2.6-1.6-2.6-3.2c0-.9.7-1.5 1.4-1.5.5 0 1 .3 1.2.7.2-.4.7-.7 1.2-.7.7 0 1.4.6 1.4 1.5 0 1.6-2.6 3.2-2.6 3.2z" fill="'+c+'" stroke="none"/>',c);},
+ sun:function(c){return svg('<circle cx="12" cy="12" r="4.5" fill="'+c+'" stroke="none"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/>',c);},
+ clipboard:function(c){return svg('<rect x="5" y="4" width="14" height="17" rx="2.5"/><rect x="9" y="2.5" width="6" height="3.5" rx="1.5" fill="'+c+'" stroke="none"/><path d="m9 13 2 2 4-4.5M9 18.5h6"/>',c);},
+ compass:function(c){return svg('<circle cx="12" cy="12" r="9.5"/><path d="m15.5 8.5-2 5-5 2 2-5z" fill="'+c+'" stroke="none"/>',c);},
+ moon:function(c){return svg('<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="'+c+'" stroke="none"/><path d="M18.5 3.5l.6 1.7 1.7.6-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6z" fill="'+c+'" stroke="none"/>',c);},
+ leaf:function(c){return svg('<path d="M5 19C5 10 11 4.5 20 4c.5 9-5 15-14 15"/><path d="M5 19c2-6 6-10 11-12"/>',c);},
+ gear:function(c){return svg('<circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/>',c);},
+ bulb:function(c){return svg('<path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.2-1 2.1h-5c0-.9-.3-1.6-1-2.1A6 6 0 0 1 12 3z" fill="'+c+'" fill-opacity=".25"/>',c);},
+ bolt:function(c){return svg('<path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" fill="'+c+'" stroke="none"/>',c);},
+ heart:function(c){return svg('<path d="M12 20.5s-7-4.3-9.3-8.7C1.2 8.9 3 5.5 6.2 5.5c1.9 0 3.2 1 4 2.2h3.6c.8-1.2 2.1-2.2 4-2.2 3.2 0 5 3.4 3.5 6.3C19 16.2 12 20.5 12 20.5z" fill="'+c+'" stroke="none"/>',c);},
+ ng:function(c){return svg('<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>',c);},
+ sign:function(c){return svg('<path d="M12 3 2.5 20h19L12 3z" fill="'+c+'" fill-opacity=".2"/><path d="M12 10v4.5"/><circle cx="12" cy="17.2" r=".4" fill="'+c+'"/>',c);},
+ tip:function(c){return svg('<path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.2-1 2.1h-5c0-.9-.3-1.6-1-2.1A6 6 0 0 1 12 3z"/>',c);}
+};
+
+/* 8タイプ：充電先(Mみんな/Hひとり) × 決め方(K気持ち/R理屈) × ペース(P計画/Nノリ) */
+var TYPES={
+MKP:{id:"kanji",nick:"頼れる幹事さん",icon:"calendar",color:"#f43f8e",bg:"#ffe3f1",
+ spec:"みんなが楽しめる段取りを、さりげなく整える人。<b>「あの人がいれば大丈夫」</b>が最高の褒め言葉です。",
+ charge:"みんなの「楽しかった！」を聞くこと",chargeSub:"集まりがうまくいくと、疲れが全部吹き飛びます",
+ happy:"「いつもありがとう。助かってるよ」",happySub:"努力に気づいてもらえると、3日は頑張れます",
+ ng:"決めたことを当日ひっくり返されること",ngSub:"段取りが崩れると、笑顔の裏で静かに再計算が始まります",
+ sign:"笑顔のまま、口数が少し減る",signSub:"「大丈夫」と言いながら、一番大丈夫じゃないサインです",
+ tips:"任せたら口を出さず、終わったら全力で感謝を",tipsSub:"「次は私がやるね」の一言が何より効きます",
+ funny:"地雷は「決めたことを当日ひっくり返されること」",
+ traits:["友達の誕生日と好物を、だいたい暗記している","旅行の行程表を作るのが、実は楽しい","場の空気が悪いと、自分のせいかと悩む","頼まれていない世話まで焼いてしまう","「みんなはどう思う？」が口癖"],
+ good:"HKN",goodWhy:"自由な空気に緩めてもらえて、幹事の肩の力が抜けます",
+ bad:"HRN",badWhy:"ひらめきで予定が変わりがちで、段取りが崩れてドキドキします"},
+MKN:{id:"hidamari",nick:"ひだまりムードメーカー",icon:"sun",color:"#e8a100",bg:"#fff3c4",
+ spec:"いるだけで場が明るくなる、太陽みたいな人。楽しさの感度は天才的で、<b>初対面でも5分で常連の顔</b>をします。",
+ charge:"誰かと笑うこと、新しい場所に行くこと",chargeSub:"予定が入っているだけで、朝からごきげんです",
+ happy:"「一緒にいると元気出る！」",happySub:"素直に褒められると、その人のために頑張ってしまいます",
+ ng:"「落ち着いて」「空気読んで」と言われること",ngSub:"熱量を止められると、しゅんとしてしまいます",
+ sign:"急に静かになって、スマホを見始める",signSub:"いつも明るい分、静かさが分かりやすいサインです",
+ tips:"面白そうな誘いは、まず「行く！」の勢いで",tipsSub:"細かい説明は後回し。楽しさが伝われば動きます",
+ funny:"地雷は「落ち着いて」と言われること",
+ traits:["集合写真では、なぜか一番目立っている","「楽しそう」が行動のほぼ全ての理由","昨日悩んでいたことを、今日は忘れている","初対面の人と30分で人生相談をしている","家計簿は3日で存在を忘れる"],
+ good:"HKP",goodWhy:"じっくり話を聞いてくれる相手だと、安心してはしゃげます",
+ bad:"HRP",badWhy:"計画と段取り重視のペースに、ノリが合わず息苦しくなりがち"},
+MRP:{id:"dandori",nick:"テキパキ段取り名人",icon:"clipboard",color:"#2196e8",bg:"#e0f3ff",
+ spec:"目標を決めたら最短ルートで進む、頼れる実務派。<b>無駄な会議を見ると仕切りたくてうずうず</b>します。",
+ charge:"物事が計画通りに片付いていくこと",chargeSub:"チェックリストが埋まる音が、一番のご褒美です",
+ happy:"「さすが、仕事が早いね」",happySub:"能力を認められる言葉が、何よりの燃料です",
+ ng:"言い訳と、決められないままの放置",ngSub:"「で、結局どうするの？」が口癖になりがちです",
+ sign:"眉間にシワが寄って、声が少し低くなる",signSub:"怒っているのではなく、頭の中で再計画中です",
+ tips:"結論と期限を先に伝えて、任せたら見守る",tipsSub:"途中でやり方に口を出すと、やる気が半減します",
+ funny:"充電方法は「チェックリストが埋まっていくこと」",
+ traits:["旅行の行程表を分刻みで作ってしまう","人の適材適所を瞬時に見抜く","弱みを見せるのが、少し負けだと思っている","待ち合わせの10分前には着いている","「結論から言って」が口癖"],
+ good:"HKN",goodWhy:"マイペースな空気が、張りつめた肩の力を抜いてくれます",
+ bad:"MKN",badWhy:"ノリと勢いで予定が変わると、段取りが崩れてイライラしがち"},
+MRN:{id:"boukenka",nick:"ワクワク冒険家",icon:"compass",color:"#12a5c4",bg:"#dcf4fa",
+ spec:"新しい店、新しい味、新しい人。全部まず飛び込んでから考える人。<b>失敗も笑い話に変える才能</b>は本物です。",
+ charge:"初めての体験と、ちょっとした勝負",chargeSub:"退屈が一番の天敵。刺激があると目が輝きます",
+ happy:"「お前といると飽きないね」",happySub:"一緒に楽しんでくれる人が、一番の味方です",
+ ng:"長々とした説明と、結論のない話",ngSub:"話が長いと、足が勝手に動き始めます",
+ sign:"つまらなそうに、別のことを始める",signSub:"機嫌というより、興味が次の場所へ移動したサインです",
+ tips:"「とりあえずやってみよう」で誘うのが正解",tipsSub:"ルールで縛るより、任せた方が力を発揮します",
+ funny:"充電方法は「初めての体験と、ちょっとした勝負」",
+ traits:["メニューの値段は、頼んだ後に見る","「なんとかなる」が本当になんとかなってきた","勝負事になると急に本気の顔になる","明日の自分に、今日のツケを回しがち","知らない路地を見ると、入りたくなる"],
+ good:"HRP",goodWhy:"アイデアを形にしてくれる相手がいると、冒険が実ります",
+ bad:"MKP",badWhy:"段取りを守りたい幹事さんと、勢いのペースがぶつかりがち"},
+HKP:{id:"kikiyaku",nick:"ほっとする聞き役",icon:"moon",color:"#7c5ce0",bg:"#ece5ff",
+ spec:"静かに話を聞いて、場を和ませる人。相談が集まってくるのは、<b>安心感がにじみ出ている</b>からです。",
+ charge:"一人でゆっくりする時間と、好きな音楽",chargeSub:"人と会った日は、静かな夜でバランスを取ります",
+ happy:"「話してたら落ち着いた。ありがとう」",happySub:"役に立てたと分かると、心がほっと温まります",
+ ng:"大勢の前で急に話を振られること",ngSub:"準備なしの注目は、内心かなりドキドキしています",
+ sign:"返信が短くなって、少し距離を置く",signSub:"嫌いになったのではなく、充電が必要なサインです",
+ tips:"急かさず、そっと声をかけるのが一番効く",tipsSub:"「無理しなくていいよ」の一言で、ぐっと楽になります",
+ funny:"地雷は「大勢の前で急に話を振られること」",
+ traits:["友達の悩み相談が、なぜか集まってくる","誰かが輪から外れていると放っておけない","自分のことは後回しで、疲れてから気づく","約束の時間の10分前には着いている","褒めるのが上手くて、嘘がつけない"],
+ good:"MKN",goodWhy:"明るく引っ張ってくれる相手だと、安心して輪に入れます",
+ bad:"MRN",badWhy:"勢いとスピードに圧倒されて、ついていくのが疲れてしまいます"},
+HKN:{id:"jiyujin",nick:"マイペースな自由人",icon:"leaf",color:"#38b6e3",bg:"#e0f3ff",
+ spec:"自分の世界とペースを大事にする人。無理に合わせない分、<b>好きなものへの愛は本物</b>です。",
+ charge:"一人で好きなことに没頭する時間",chargeSub:"何もしない休日も、立派な充電方法です",
+ happy:"「そのままでいいよ」「無理しないでね」",happySub:"ペースを尊重されると、心を開いてくれます",
+ ng:"予定を詰め込まれること、干渉されすぎること",ngSub:"自由が減ると、そっとフェードアウトします",
+ sign:"連絡の返信が、ゆっくりになる",signSub:"怒っているのではなく、自分の世界にこもっているサインです",
+ tips:"誘いは「来れたら来てね」くらいの距離感で",tipsSub:"断られても気にしないで。次は来てくれます",
+ funny:"充電方法は「一人で好きなことに没頭すること」",
+ traits:["興味のあることには、時間を忘れて没頭する","流行りより、自分の「好き」で選ぶ","一人の外食も、一人の旅行も平気","散らかって見えて、本人は把握している","急な誘いは、だいたい断る（悪気はない）"],
+ good:"MKP",goodWhy:"段取りを整えてくれる相手だと、自由にのびのびできます",
+ bad:"MRP",badWhy:"計画と効率を迫られると、息苦しくなって距離を置きがち"},
+HRP:{id:"shokunin",nick:"コツコツ職人さん",icon:"gear",color:"#5b8def",bg:"#e3ecff",
+ spec:"決めたことを淡々と積み上げる、信頼の人。派手さはないけれど、<b>最後に頼れるのはこのタイプ</b>です。",
+ charge:"静かな環境で、作業に集中すること",chargeSub:"一人の時間が確保できると、機嫌が安定します",
+ happy:"「いつも正確で助かるよ」",happySub:"コツコツした努力を見ていてもらえると嬉しいです",
+ ng:"土壇場での予定変更と、根拠のない指示",ngSub:"「前回はこうだったけど」と、つい言ってしまいます",
+ sign:"無言で作業を続け、質問に短く答える",signSub:"集中しているのか、疲れているのかは声のトーンで判断を",
+ tips:"理由と手順を伝えて、静かに見守る",tipsSub:"途中で邪魔をしないことが、最大の応援です",
+ funny:"地雷は「土壇場での予定変更」",
+ traits:["「いつも通り」が一番落ち着く","約束は守る、時間は守る、記録は残す","新しいやり方には、まず実績を求める","感情を顔に出すのが少し苦手","コツコツ続ける力だけは異常に高い"],
+ good:"MRN",goodWhy:"新しい刺激を運んでくれる相手が、世界を広げてくれます",
+ bad:"MKN",badWhy:"明るいノリと急な変更に、ペースを乱されて疲れがち"},
+HRN:{id:"tankyu",nick:"ひらめき探求者",icon:"bulb",color:"#d81b74",bg:"#ffe3f1",
+ spec:"気になったら、とことん調べる好奇心の人。<b>知らない話と新しいアイデア</b>が一番の好物です。",
+ charge:"面白い情報を掘り下げる一人の時間",chargeSub:"調べ物が始まると、時間を忘れてしまいます",
+ happy:"「その話、もっと聞かせて」",happySub:"興味を持って聞いてもらえると、目が輝きます",
+ ng:"「前例がないからダメ」と言われること",ngSub:"理由のない禁止には、つい反論したくなります",
+ sign:"議論モードに入って、質問が増える",signSub:"納得できていないサイン。理由を聞くと落ち着きます",
+ tips:"まず「面白いね」と受け止めてから相談を",tipsSub:"自由に試させると、思わぬ答えを持ってきます",
+ funny:"地雷は「前例がないからダメ」と言われること",
+ traits:["「それって本当にそう？」とまず疑う","買った本の半分は、途中までしか読んでいない","ルールを見ると、抜け道を探してしまう","飽きる速さだけは誰にも負けない","深夜に急に調べ物が始まる"],
+ good:"MRN",goodWhy:"好奇心の波長が合って、話が止まらなくなります",
+ bad:"MKP",badWhy:"段取りを守りたい相手と、ひらめきの自由さがぶつかりがち"}
+};
+var ORDER=["MKP","MKN","MRP","MRN","HKP","HKN","HRP","HRN"];
+var TODAY=[
+ "今日は好きな飲み物を一杯、ゆっくりどうぞ",
+ "今日は「ありがとう」を一回多めに言うと吉",
+ "今日は早めに休むのが一番のご褒美",
+ "今日は気になっていたことを一つ試してみて",
+ "今日は誰かと美味しいものを分け合うと吉",
+ "今日はスマホを置いて、ぼーっとする時間を",
+ "今日は自分を褒める言葉を声に出してみて",
+ "今日は小さな「できた」を数えるとごきげんに"
+];
+
+
+/* ---------- i18n (JP / KR) ---------- */
+var UI={
+ja:{docTitle:"あなたの取扱説明書診断｜10問でわかる、あなたの扱い方",
+ docDesc:"10問・約1分。充電方法、喜ぶ言葉、地雷、機嫌が悪いときのサインまで。あなたの取扱説明書ができます。みんなはどう扱われたい？",
+ ribbon:"あなたの取扱説明書診断",eyebrow:"10問で、あなたの取扱説明書ができます",
+ h1:'あなたの<span class="hl">取扱説明書</span>診断',
+ lead:'<span class="ph">いつもの日常のクセを</span><span class="ph"><strong>10問</strong>聞くだけ。</span><span class="ph">あなたを上手に扱うための</span><span class="ph">説明書が完成します。</span><span class="ph">できたら、友達や恋人に</span><span class="ph">見せてみてください。</span>',
+ mpLabel:"取扱説明書に書かれること",mp1:"充電方法",mp1s:"元気の回復のしかた",mp2:"喜ぶ言葉",mp2s:"言われると嬉しい一言",
+ mp3:"地雷・NG行動",mp3s:"これだけはやめて",mp4:"上手な扱い方のコツ",mp4s:"周りへのお願い",
+ chip1:"<b>10</b> 問",chip2:"<b>8</b> タイプ",chip3:"約 <b>1</b> 分",chip4:"登録 <b>不要</b>",
+ startBtn:"説明書をつくる ▶",startSub:'<span class="ph">二択です。</span><span class="ph">考え込むより、</span><span class="ph">直感で選ぶ方が当たります。</span>',
+ step1:"10問に直感で答える<small>休みの日、旅行、買い物…いつもの場面ばかり</small>",
+ step2:"あなたの取扱説明書が完成<small>充電方法から地雷まで、まるっと分かる</small>",
+ step3:"友達・恋人に見せる<small>「私、こう扱ってね」と送るのが楽しい</small>",
+ openTypes:"8タイプ一覧<small>あの人はどのタイプ？</small>",openGuess:"友達のタイプを予想する<small>挑戦文をコピーして送ろう</small>",
+ back:"← 前の質問",homeBtn:"⌂ トップへ",quizHint:"キーボードの 1・2 でも選べます",
+ resultDone:"取扱説明書、完成しました",shareBtn:"結果をXでシェアする",
+ shareNote:'<span class="ph">「みんなはどう扱われたい？」</span><span class="ph">と聞く文面が入ります。</span><span class="ph">「当たってる」「地雷が一緒」の</span><span class="ph">ひとことを添えると</span><span class="ph">盛り上がります。</span>',
+ mLabel:"あなたの取扱説明書",secBasic:"基本の扱い方",secTraits:"当てはまりチェック",secAxes:"あなたの傾向",secCompat:"相性",
+ goodLabel:"一緒にいて楽なタイプ",badLabel:"ぶつかりやすいタイプ",
+ mFoot:"<b>#取扱説明書診断</b>　みんなはどう扱われたい？",
+ copyBtn:"結果文をコピー",downloadBtn:"カードを保存",retryBtn:"もう一度診断する",
+ resultTypes:"8タイプ一覧<small>友達のタイプと比べる</small>",resultGuess:"友達のタイプを予想する<small>挑戦文をコピーして送ろう</small>",
+ adLabel:"広告",adPlaceholder:"広告スペース",
+ prHead:"おすすめ枠",prTitle:"ごきげん充電グッズのおすすめ",
+ prBody:'<span class="ph">好きな飲み物、入浴剤、</span><span class="ph">ほっとする雑貨などを</span><span class="ph">紹介する枠です。</span><span class="ph">現在準備中です。</span>',
+ typesBack:"← 戻る",typesH2:'<span class="hl">8タイプ</span>一覧',
+ typesLead:'<span class="ph">タップすると、</span><span class="ph">そのタイプの説明書が</span><span class="ph">見られます。</span><span class="ph">友達や恋人はどのタイプ？</span><br><span class="ph">下の予想モードで、</span><span class="ph">挑戦文を作って</span><span class="ph">送ることもできます。</span>',
+ guessTitle:"友達のタイプを予想する",guessHintDefault:"上の8タイプから「あの人はこれだ」と思うものを選んでください。挑戦文ができます。",
+ guessCopy:"挑戦文をコピーする",typesStart:"自分も診断する ▶",
+ footer:'あなたの取扱説明書診断<br><span class="ph">※ 楽しむための</span><span class="ph">エンタメ診断です。</span><span class="ph">結果はその日の気分で</span><span class="ph">変わっても正常です。</span>',
+ copiedResult:"結果文をコピーしました",copiedGuess:"挑戦文をコピーしました",copyFail:"コピーできませんでした",
+ cardSaved:"カード画像を保存しました",todayPrefix:"今日の扱い方：",
+ cardLabel:"あ な た の 取 扱 説 明 書",cardFoot:"#取扱説明書診断　みんなはどう扱われたい？",
+ soundOn:"音をオフにする",soundOff:"音をオンにする",desk1:"トリセツ.exe",desk2:"タイプ一覧",desk3:"ともだち予想",desk4:"おと",winSteps:"♥ あそびかた.txt",winQuiz:"♥ しつもん.exe",winManual:"♥ torisetsu.exe",winPr:"★ おすすめ.txt",winGuess:"★ ともだち予想.txt",winTypes:"♥ タイプずかん.txt",loadingText:"説明書を作成中…",loadingCancel:"キャンセル"},
+ko:{docTitle:"나의 사용설명서 진단｜10문항으로 알아보는 나를 다루는 법",
+ docDesc:"10문항·약 1분. 충전 방법, 기뻐하는 말, 지뢰, 기분이 안 좋을 때의 신호까지. 나의 사용설명서가 완성돼요. 여러분은 어떻게 다뤄지고 싶나요?",
+ ribbon:"나의 사용설명서 진단",eyebrow:"10문항으로 나의 사용설명서가 완성돼요",
+ h1:'나의 <span class="hl">사용설명서</span> 진단',
+ lead:'<span class="ph">평소 일상의 습관을 </span><span class="ph"><strong>10문항</strong>만 물어볼게요. </span><span class="ph">나를 잘 다루기 위한 </span><span class="ph">설명서가 완성됩니다. </span><span class="ph">완성되면 친구나 연인에게 </span><span class="ph">보여주세요.</span>',
+ mpLabel:"사용설명서에 적히는 것",mp1:"충전 방법",mp1s:"기운을 회복하는 법",mp2:"기뻐하는 말",mp2s:"들으면 기쁜 한마디",
+ mp3:"지뢰·NG 행동",mp3s:"이것만은 하지 말아줘",mp4:"잘 다루는 요령",mp4s:"주변 사람들에게 부탁",
+ chip1:"<b>10</b> 문항",chip2:"<b>8</b> 타입",chip3:"약 <b>1</b> 분",chip4:"가입 <b>불필요</b>",
+ startBtn:"설명서 만들기 ▶",startSub:'<span class="ph">둘 중 하나를 고르는 거예요. </span><span class="ph">고민하기보다 직감으로 </span><span class="ph">고르는 게 더 잘 맞아요.</span>',
+ step1:"10문항에 직감으로 답하기<small>휴일, 여행, 쇼핑… 평소의 장면들뿐</small>",
+ step2:"나의 사용설명서 완성<small>충전 방법부터 지뢰까지 한눈에</small>",
+ step3:"친구·연인에게 보여주기<small>“나, 이렇게 다뤄줘”라고 보내는 재미</small>",
+ openTypes:"8타입 목록<small>그 사람은 어떤 타입?</small>",openGuess:"친구 타입 맞혀보기<small>도전 문구를 복사해서 보내보세요</small>",
+ back:"← 이전 질문",homeBtn:"⌂ 처음으로",quizHint:"키보드 1·2로도 고를 수 있어요",
+ resultDone:"사용설명서가 완성됐어요",shareBtn:"결과를 X에 공유하기",
+ shareNote:'<span class="ph">“여러분은 어떻게 </span><span class="ph">다뤄지고 싶나요?”라고 </span><span class="ph">묻는 문구가 들어가요. </span><span class="ph">“맞혔어”, “지뢰가 똑같아” </span><span class="ph">같은 한마디를 덧붙이면 </span><span class="ph">더 재밌어져요.</span>',
+ mLabel:"나의 사용설명서",secBasic:"기본 다루는 법",secTraits:"공감 체크",secAxes:"나의 성향",secCompat:"궁합",
+ goodLabel:"함께 있으면 편한 타입",badLabel:"부딪히기 쉬운 타입",
+ mFoot:"<b>#내사용설명서진단</b>　여러분은 어떻게 다뤄지고 싶나요?",
+ copyBtn:"결과 문구 복사",downloadBtn:"카드 저장",retryBtn:"다시 진단하기",
+ resultTypes:"8타입 목록<small>친구 타입과 비교하기</small>",resultGuess:"친구 타입 맞혀보기<small>도전 문구를 복사해서 보내보세요</small>",
+ adLabel:"광고",adPlaceholder:"광고 공간",
+ prHead:"추천 코너",prTitle:"기분 충전 굿즈 추천",
+ prBody:'<span class="ph">좋아하는 음료, 입욕제, </span><span class="ph">마음이 편해지는 잡화 등을 </span><span class="ph">소개하는 코너예요. </span><span class="ph">지금 준비 중이에요.</span>',
+ typesBack:"← 돌아가기",typesH2:'<span class="hl">8타입</span> 목록',
+ typesLead:'<span class="ph">탭하면 그 타입의 </span><span class="ph">설명서를 볼 수 있어요. </span><span class="ph">친구나 연인은 </span><span class="ph">어떤 타입일까요?</span><br><span class="ph">아래 맞혀보기 모드에서 </span><span class="ph">도전 문구를 만들어 </span><span class="ph">보낼 수도 있어요.</span>',
+ guessTitle:"친구 타입 맞혀보기",guessHintDefault:"위 8타입 중에서 “그 사람은 이거다” 싶은 걸 골라주세요. 도전 문구가 만들어져요.",
+ guessCopy:"도전 문구 복사하기",typesStart:"나도 진단하기 ▶",
+ footer:'나의 사용설명서 진단<br><span class="ph">※ 재미로 즐기는 </span><span class="ph">엔터테인먼트 진단이에요. </span><span class="ph">결과가 그날 기분에 따라 </span><span class="ph">달라져도 정상이에요.</span>',
+ copiedResult:"결과 문구를 복사했어요",copiedGuess:"도전 문구를 복사했어요",copyFail:"복사하지 못했어요",
+ cardSaved:"카드 이미지를 저장했어요",todayPrefix:"오늘의 다루는 법: ",
+ cardLabel:"나 의 사 용 설 명 서",cardFoot:"#내사용설명서진단　여러분은 어떻게 다뤄지고 싶나요?",
+ soundOn:"소리 끄기",soundOff:"소리 켜기",desk1:"사용설명서.exe",desk2:"타입 목록",desk3:"친구 맞히기",desk4:"소리",winSteps:"♥ 노는 법.txt",winQuiz:"♥ 질문.exe",winManual:"♥ torisetsu.exe",winPr:"★ 추천.txt",winGuess:"★ 친구 맞히기.txt",winTypes:"♥ 타입 도감.txt",loadingText:"설명서를 만드는 중…",loadingCancel:"취소"}
+};
+var QUESTIONS_KR=[
+ {tag:"휴일",text:"쉬는 날. 기운이 회복되는 건 어느 쪽인가요?",choices:["친구들과 왁자지껄 보내기. 웃으면 충전돼요","혼자서 여유롭게 보내기. 고요함이 충전이 돼요"]},
+ {tag:"여행 계획",text:"친구와의 여행. 계획은 어느 쪽이 마음 편한가요?",choices:["갈 곳도 가게도 정해서 예약 완료. 정해져 있으면 안심돼요","갈 곳만 정하고 나머지는 현지 기분대로"]},
+ {tag:"선물 고르기",text:"소중한 사람에게 줄 선물. 고르기 쉬운 건 어느 쪽인가요?",choices:["마음이 전해지는, 추억에 남는 것","실용적이고 오래 쓸 수 있는 것. 실패하고 싶지 않아요"]},
+ {tag:"단체 채팅방",text:"단체 채팅방이 아침부터 대축제. 당신은?",choices:["이모티콘 연타로 참전. 흐름은 만드는 것","읽으면서 즐기는 쪽. 답장은 필요할 때만"]},
+ {tag:"마감",text:"마감이 있는 일이나 숙제. 진행 방식은?",choices:["일찍 끝내거나 계획대로 진행해요","직전이 되어서야 신비한 집중력으로 완성해요"]},
+ {tag:"친구의 상담",text:"친구가 “일, 그만두고 싶을지도”라고 상담해 왔어요.",choices:["먼저 마음을 받아줘요. 결론은 서두르지 않게","조건이나 다음 선택지를 함께 정리해 줘요"]},
+ {tag:"주말 일정",text:"주말 일정을 생각할 때 먼저 떠오르는 건?",choices:["누군가와 나가고 싶어요. 일정이 생기면 설레요","혼자만의 시간 확보. 일정이 꽉 차면 조금 피곤해요"]},
+ {tag:"방 정리",text:"당신의 방이나 책상 상태는 어떤가요?",choices:["물건 자리가 정해져 있지 않으면 불안해요","어질러져 보여도 본인은 다 파악하고 있어요 (아마도)"]},
+ {tag:"쇼핑",text:"새 스마트폰이나 이어폰을 살 때 결정적인 건?",choices:["디자인과 ‘갖고 있는 나’의 설렘","스펙·가격·후기를 비교하고 납득한 뒤에"]},
+ {tag:"지친 날 밤",text:"지친 날 밤. 회복하는 방법은?",choices:["누군가와 이야기하거나 밥 먹으러 가기. 사람을 만나면 기운이 나요","집에서 혼자 목욕과 영상으로 푹 쉬기"]}
+];
+var AXES_KR={energy:["다 함께","혼자만의 시간"],decide:["마음으로 결정","논리로 결정"],pace:["계획대로","그때그때 기분대로"]};
+var CHEERS_KR=["","좋은 흐름이에요!","그대로 가요!","척척 진행 중이에요","곧 절반이에요","절반 왔어요!","조금만 더요","설명서가 보이기 시작해요","얼마 안 남았어요","마지막 질문이에요!"];
+var TODAY_KR=[
+ "오늘은 좋아하는 음료 한 잔을 천천히 즐겨보세요",
+ "오늘은 “고마워”를 한 번 더 말하면 좋아요",
+ "오늘은 일찍 쉬는 게 최고의 선물이에요",
+ "오늘은 궁금했던 것을 하나 시도해 보세요",
+ "오늘은 누군가와 맛있는 걸 나눠 먹으면 좋아요",
+ "오늘은 스마트폰을 내려놓고 멍하니 있는 시간을 가져보세요",
+ "오늘은 나를 칭찬하는 말을 소리 내어 해보세요",
+ "오늘은 작은 ‘해냈다’를 세어보면 기분이 좋아져요"
+];
+var TYPES_KR={
+MKP:{nick:"든든한 모임 총무",spec:"모두가 즐길 수 있게 슬쩍 준비를 갖추는 사람. <b>“그 사람이 있으면 안심”</b>이 최고의 칭찬이에요.",
+ charge:"모두의 “즐거웠어!”를 듣는 것",chargeSub:"모임이 잘 풀리면 피로가 싹 날아가요",
+ happy:"“항상 고마워. 큰 도움이 돼”",happySub:"노력을 알아주면 3일은 힘낼 수 있어요",
+ ng:"정한 것을 당일에 뒤집히는 것",ngSub:"준비가 무너지면 미소 뒤에서 조용히 재계산이 시작돼요",
+ sign:"미소는 그대로, 말수가 조금 줄어요",signSub:"“괜찮아”라고 하면서 제일 안 괜찮은 신호예요",
+ tips:"맡겼으면 참견하지 말고, 끝나면 온 힘으로 감사하기",tipsSub:"“다음엔 내가 할게” 한마디가 무엇보다 효과가 있어요",
+ funny:"지뢰는 “정한 것을 당일에 뒤집히는 것”",
+ traits:["친구 생일과 취향을 대충 외우고 있다","여행 일정표 만들기가 사실 즐겁다","분위기가 나쁘면 내 탓인가 고민한다","부탁받지 않은 챙김까지 해버린다","“다들 어떻게 생각해?”가 말버릇"],
+ goodWhy:"자유로운 분위기에 풀어져서 총무의 어깨 힘이 빠져요",
+ badWhy:"번뜩임으로 일정이 바뀌기 쉬워 준비가 무너져 조마조마해요"},
+MKN:{nick:"햇살 분위기메이커",spec:"있는 것만으로 자리가 밝아지는 태양 같은 사람. 재미 감각은 천재적이고, <b>처음 만난 자리에서도 5분 만에 단골 얼굴</b>을 해요.",
+ charge:"누군가와 웃는 것, 새로운 곳에 가는 것",chargeSub:"일정이 있는 것만으로 아침부터 기분이 좋아요",
+ happy:"“같이 있으면 기운이 나!”",happySub:"솔직하게 칭찬받으면 그 사람을 위해 힘내버려요",
+ ng:"“진정해”, “분위기 파악해”라고 듣는 것",ngSub:"열량을 막으면 금세 시무룩해져요",
+ sign:"갑자기 조용해져서 스마트폰을 보기 시작해요",signSub:"늘 밝은 만큼 조용함이 알기 쉬운 신호예요",
+ tips:"재밌어 보이는 초대는 먼저 “갈게!”의 기세로",tipsSub:"자세한 설명은 나중에. 재미가 전해지면 움직여요",
+ funny:"지뢰는 “진정해”라고 듣는 것",
+ traits:["단체 사진에서는 왠지 제일 눈에 띈다","“재밌어 보여”가 행동의 거의 모든 이유","어제 고민하던 것을 오늘은 잊어버렸다","처음 만난 사람과 30분 만에 인생 상담을 하고 있다","가계부는 3일 만에 존재를 잊어버린다"],
+ goodWhy:"차분히 이야기를 들어주는 상대면 안심하고 신나게 놀 수 있어요",
+ badWhy:"계획과 준비 중시의 속도에 노리가 맞지 않아 답답해지기 쉬워요"},
+MRP:{nick:"척척 준비의 달인",spec:"목표를 정하면 최단 루트로 나아가는 든든한 실무파. <b>쓸데없는 회의를 보면 나서고 싶어 근질근질</b>해요.",
+ charge:"일이 계획대로 정리되어 가는 것",chargeSub:"체크리스트가 채워지는 소리가 최고의 보상예요",
+ happy:"“역시, 일 처리가 빠르네”",happySub:"능력을 인정받는 말이 무엇보다의 연료예요",
+ ng:"핑계와, 정하지 못한 채 방치하는 것",ngSub:"“그래서 결국 어떻게 할 거야?”가 말버릇이 되기 쉬워요",
+ sign:"미간에 주름이 잡히고 목소리가 조금 낮아져요",signSub:"화난 게 아니라 머릿속에서 다시 계획 중이에요",
+ tips:"결론과 기한을 먼저 전하고, 맡겼으면 지켜보기",tipsSub:"중간에 방법에 참견하면 의욕이 반으로 줄어요",
+ funny:"충전 방법은 “체크리스트가 채워져 가는 것”",
+ traits:["여행 일정표를 분 단위로 만들어버린다","사람의 적재적소를 순식간에 간파한다","약점을 보이는 게 조금 지는 거라고 생각한다","약속 10분 전에는 도착해 있다","“결론부터 말해줘”가 말버릇"],
+ goodWhy:"마이페이스한 분위기가 팽팽한 어깨 힘을 풀어줘요",
+ badWhy:"노리와 기세로 일정이 바뀌면 준비가 무너져 짜증 나기 쉬워요"},
+MRN:{nick:"두근두근 모험가",spec:"새로운 가게, 새로운 맛, 새로운 사람. 전부 일단 뛰어든 뒤 생각하는 사람. <b>실패도 웃음거리로 바꾸는 재능</b>은 진짜예요.",
+ charge:"처음 해보는 경험과 약간의 승부",chargeSub:"지루함이 최대의 적. 자극이 있으면 눈이 반짝여요",
+ happy:"“너랑 있으면 지루할 틈이 없어”",happySub:"함께 즐겨주는 사람이 최고의 아군이에요",
+ ng:"길고 긴 설명과 결론 없는 이야기",ngSub:"이야기가 길어지면 발이 저절로 움직이기 시작해요",
+ sign:"지루한 듯 다른 일을 시작해요",signSub:"기분이라기보다 관심이 다음 장소로 이동한 신호예요",
+ tips:"“일단 해보자”로 초대하는 게 정답",tipsSub:"규칙으로 묶기보다 맡기는 쪽이 힘을 발휘해요",
+ funny:"충전 방법은 “처음 해보는 경험과 약간의 승부”",
+ traits:["메뉴 가격은 주문한 뒤에 본다","“어떻게든 돼”가 정말 어떻게든 되어왔다","승부에서는 갑자기 진지한 얼굴이 된다","내일의 나에게 오늘의 빚을 넘기기 쉽다","모르는 골목을 보면 들어가고 싶어진다"],
+ goodWhy:"아이디어를 형태로 만들어주는 상대가 있으면 모험이 결실을 맺어요",
+ badWhy:"준비를 지키고 싶은 총무와 기세의 속도가 부딪히기 쉬워요"},
+HKP:{nick:"마음 편한 들어주는 사람",spec:"조용히 이야기를 듣고 자리를 부드럽게 만드는 사람. 상담이 모이는 건 <b>안심감이 배어 나오기</b> 때문이에요.",
+ charge:"혼자 여유롭게 보내는 시간과 좋아하는 음악",chargeSub:"사람을 만난 날은 조용한 밤으로 균형을 맞춰요",
+ happy:"“이야기하다 보니 마음이 놓였어. 고마워”",happySub:"도움이 됐다고 알면 마음이 포근해져요",
+ ng:"많은 사람 앞에서 갑자기 말을 걸리는 것",ngSub:"준비 없는 주목은 속으로 꽤 두근거리고 있어요",
+ sign:"답장이 짧아지고 조금 거리를 둬요",signSub:"싫어진 게 아니라 충전이 필요하다는 신호예요",
+ tips:"재촉하지 말고 살짝 말을 거는 게 제일 효과적",tipsSub:"“무리하지 않아도 돼” 한마디로 한결 편해져요",
+ funny:"지뢰는 “많은 사람 앞에서 갑자기 말을 걸리는 것”",
+ traits:["친구 고민 상담이 왠지 모여든다","누군가 무리에서 빠져 있으면 내버려둘 수 없다","내 일은 뒤로 미루다 지치고 나서야 알아차린다","약속 시간 10분 전에는 도착해 있다","칭찬을 잘하고 거짓말을 못 한다"],
+ goodWhy:"밝게 이끌어주는 상대면 안심하고 무리에 들어갈 수 있어요",
+ badWhy:"기세와 속도에 압도되어 따라가는 게 피곤해져요"},
+HKN:{nick:"마이페이스 자유인",spec:"자기 세계와 속도를 소중히 여기는 사람. 무리해서 맞추지 않는 만큼 <b>좋아하는 것에 대한 사랑은 진짜</b>예요.",
+ charge:"혼자 좋아하는 것에 몰두하는 시간",chargeSub:"아무것도 안 하는 휴일도 훌륭한 충전 방법이에요",
+ happy:"“그대로도 괜찮아”, “무리하지 마”",happySub:"속도를 존중받으면 마음을 열어줘요",
+ ng:"일정을 빽빽하게 채우는 것, 지나친 간섭",ngSub:"자유가 줄면 살짝 사라져버려요",
+ sign:"연락 답장이 느려져요",signSub:"화난 게 아니라 자기 세계에 들어가 있는 신호예요",
+ tips:"초대는 “올 수 있으면 와줘” 정도의 거리감으로",tipsSub:"거절당해도 신경 쓰지 마세요. 다음엔 와줄 거예요",
+ funny:"충전 방법은 “혼자 좋아하는 것에 몰두하는 것”",
+ traits:["관심 있는 것에는 시간을 잊고 몰두한다","유행보다 내 ‘좋아해’로 고른다","혼밥도 혼자 여행도 괜찮다","어질러져 보여도 본인은 파악하고 있다","갑작스러운 초대는 대개 거절한다 (악의는 없음)"],
+ goodWhy:"준비를 갖춰주는 상대면 자유롭게 쭉쭉 뻗을 수 있어요",
+ badWhy:"계획과 효율을 강요받으면 답답해져 거리를 두기 쉬워요"},
+HRP:{nick:"묵묵한 장인",spec:"정한 것을 담담히 쌓아가는 신뢰의 사람. 화려하진 않지만 <b>마지막에 의지할 수 있는 건 이 타입</b>이에요.",
+ charge:"조용한 환경에서 작업에 집중하는 것",chargeSub:"혼자만의 시간이 확보되면 기분이 안정돼요",
+ happy:"“항상 정확해서 큰 도움이 돼”",happySub:"묵묵한 노력을 봐주고 있으면 기뻐요",
+ ng:"막판 일정 변경과 근거 없는 지시",ngSub:"“지난번엔 이랬는데요”라고 말해버리기 쉬워요",
+ sign:"말없이 작업을 계속하고 질문에 짧게 답해요",signSub:"집중 중인지 지친 건지는 목소리 톤으로 판단하세요",
+ tips:"이유와 순서를 전하고 조용히 지켜보기",tipsSub:"중간에 방해하지 않는 게 최대의 응원이에요",
+ funny:"지뢰는 “막판 일정 변경”",
+ traits:["“늘 하던 대로”가 제일 마음 편하다","약속은 지키고, 시간은 지키고, 기록은 남긴다","새로운 방법에는 먼저 실적을 요구한다","감정을 얼굴에 드러내는 게 조금 서툴다","묵묵히 계속하는 힘만은 비정상적으로 높다"],
+ goodWhy:"새로운 자극을 가져다주는 상대가 세계를 넓혀줘요",
+ badWhy:"밝은 노리와 갑작스러운 변경에 속도가 흐트러져 지치기 쉬워요"},
+HRN:{nick:"번뜩이는 탐구자",spec:"궁금해지면 끝까지 파고드는 호기심의 사람. <b>모르는 이야기와 새로운 아이디어</b>가 제일 좋아하는 음식이에요.",
+ charge:"재밌는 정보를 파고드는 혼자만의 시간",chargeSub:"조사가 시작되면 시간을 잊어버려요",
+ happy:"“그 이야기, 더 들려줘”",happySub:"관심을 갖고 들어주면 눈이 반짝여요",
+ ng:"“전례가 없어서 안 돼”라고 듣는 것",ngSub:"이유 없는 금지에는 반박하고 싶어져요",
+ sign:"토론 모드에 들어가 질문이 늘어요",signSub:"납득하지 못했다는 신호. 이유를 들으면 진정돼요",
+ tips:"먼저 “재밌네”라고 받아준 뒤 상담하기",tipsSub:"자유롭게 시도하게 하면 뜻밖의 답을 가져와요",
+ funny:"지뢰는 “전례가 없어서 안 돼”라고 듣는 것",
+ traits:["“그거 정말 그래?”라고 먼저 의심한다","산 책의 절반은 중간까지만 읽었다","규칙을 보면 빠져나갈 길을 찾는다","질리는 속도만은 누구에게도 지지 않는다","심야에 갑자기 조사가 시작된다"],
+ goodWhy:"호기심의 파장이 맞아 이야기가 멈추지 않아요",
+ badWhy:"준비를 지키고 싶은 상대와 번뜩임의 자유로움이 부딪히기 쉬워요"}
+};
+var lang="ja",soundOn=true;
+try{var _l=localStorage.getItem("torisetsu-lang");if(_l==="ko"||_l==="ja")lang=_l;
+ var _s=localStorage.getItem("torisetsu-sound");if(_s==="off")soundOn=false;}catch(e){}
+function T(key){return UI[lang][key];}
+function typeData(key){
+ var base=TYPES[key];if(lang!=="ko")return base;
+ var o={},k;for(k in base)o[k]=base[k];
+ var kr=TYPES_KR[key];for(k in kr)o[k]=kr[k];
+ return o;
+}
+function nickOf(key){return typeData(key).nick;}
+function specHtml(html){
+ var m=String(html).match(/^([\s\S]*?)<b>([\s\S]*?)<\/b>([\s\S]*)$/);
+ if(!m)return phraseHtml(html);
+ return phraseHtml(m[1])+'<b class="ph">'+escHtml(m[2])+"</b>"+phraseHtml(m[3]);
+}
+function escHtml(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function phraseHtml(t){
+ if(lang==="ko")return escHtml(t);
+ var clauses=String(t).match(/[^。、？！]+[。、？！]?/g)||[String(t)];
+ var out="";
+ clauses.forEach(function(clause){
+  var chunks=clause.replace(/([はがをにでともへて])(?=[ァ-ヶ一-龯「])/g,"$1\u0001").split("\u0001");
+  chunks.forEach(function(c){if(c)out+='<span class="ph">'+escHtml(c)+"</span>";});
+ });
+ return out;
+}
+function girlSrc(key){return "assets/girl-"+TYPES[key].id+".webp";}
+/* 共有用URL: 現在のページURL（ハッシュなし）に ?from=タイプID を付ける。
+   GitHub Pages等の公開ページ（トップレベル表示）でのみ付け、埋め込み表示時は内部URLを出さない */
+function sharePageUrl(typeKey){
+ try{
+  if(window.top!==window.self)return "";
+  if(!/^https?:$/.test(window.location.protocol))return "";
+  var u=new URL(window.location.href);
+  u.hash="";
+  if(typeKey&&TYPES[typeKey])u.searchParams.set("from",TYPES[typeKey].id);
+  return u.toString();
+ }catch(e){return "";}
+}
+function withShareUrl(text,typeKey){
+ var url=sharePageUrl(typeKey);
+ return url?text+"\n"+url:text;
+}
+
+/* ---------- button sounds (WebAudio) ---------- */
+var audioCtx=null;
+function ensureAudio(){
+ if(!soundOn)return null;
+ try{
+  if(!audioCtx){var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;audioCtx=new AC();}
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  return audioCtx;
+ }catch(e){return null;}
+}
+function tone(freq,endFreq,dur,delay,vol,type){
+ var ctx=ensureAudio();if(!ctx)return;
+ var t0=ctx.currentTime+(delay||0);
+ var osc=ctx.createOscillator(),g=ctx.createGain();
+ osc.type=type||"sine";
+ osc.frequency.setValueAtTime(freq,t0);
+ if(endFreq)osc.frequency.exponentialRampToValueAtTime(endFreq,t0+dur);
+ g.gain.setValueAtTime(0.0001,t0);
+ g.gain.exponentialRampToValueAtTime(vol||0.12,t0+0.015);
+ g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);
+ osc.connect(g);g.connect(ctx.destination);
+ osc.start(t0);osc.stop(t0+dur+0.05);
+}
+function playPop(kind){
+ if(!soundOn)return;
+ if(kind==="answer"){tone(560,920,0.14,0,0.13);}
+ else if(kind==="confirm"){tone(660,null,0.12,0,0.11,"triangle");tone(990,null,0.18,0.08,0.11,"triangle");}
+ else if(kind==="back"){tone(480,320,0.14,0,0.09);}
+ else if(kind==="jingle"){var notes=[523,659,784,1047];for(var i=0;i<notes.length;i++)tone(notes[i],null,0.28,i*0.11,0.11,"triangle");}
+ else{tone(720,980,0.1,0,0.09);}
+}
+document.addEventListener("click",function(e){
+ var b=e.target.closest?e.target.closest("button,a.share-btn"):null;
+ if(!b||b.disabled||b.id==="sound-btn")return;
+ var kind="pop";
+ if(b.classList.contains("choice"))kind="answer";
+ else if(b.id.indexOf("back")>=0)kind="back";
+ else if(b.id==="start-btn"||b.id==="types-start-btn"||b.id==="retry-btn")kind="confirm";
+ playPop(kind);
+},true);
+
+
+var $=function(id){return document.getElementById(id);};
+var screens={title:$("screen-title"),quiz:$("screen-quiz"),result:$("screen-result"),types:$("screen-types")};
+var answers=[],current=0,resultKey=null,selectedType=null,typesReturn="title",lock=false,currentScreen="title";
+
+function show(name){
+ currentScreen=name;
+ Object.keys(screens).forEach(function(k){screens[k].hidden=(k!==name);});
+ window.scrollTo(0,0);
+}
+function goHome(){
+ if(typeof loadingTimer!=="undefined"&&loadingTimer){clearTimeout(loadingTimer);loadingTimer=null;}
+ $("loading-overlay").hidden=true;
+ answers=[];current=0;lock=false;resultKey=null;selectedType=null;typesReturn="title";
+ $("type-detail").hidden=true;
+ $("guess-text").hidden=true;
+ $("guess-copy-btn").hidden=true;
+ $("guess-hint").textContent=T("guessHintDefault");
+ if(typeof buildTypeGrid==="function")buildTypeGrid();
+ show("title");
+}
+function toast(msg){
+ var t=$("toast");t.textContent=msg;t.classList.add("show");
+ clearTimeout(t._timer);t._timer=setTimeout(function(){t.classList.remove("show");},2600);
+}
+function copyText(text,msg){
+ function done(){toast(msg);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(text).then(done,function(){fallback();});
+ }else{fallback();}
+ function fallback(){
+  var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");done();}catch(e){toast(T("copyFail"));}
+  document.body.removeChild(ta);
+ }
+}
+function typeById(id){
+ for(var i=0;i<ORDER.length;i++){if(TYPES[ORDER[i]].id===id)return ORDER[i];}
+ return null;
+}
+var friendKey=null;
+try{
+ var from=new URLSearchParams(window.location.search).get("from");
+ if(from)friendKey=typeById(from);
+}catch(e){}
+function renderFriendBanner(){
+ var fb=$("friend-banner");
+ if(!friendKey){fb.hidden=true;return;}
+ fb.innerHTML=lang==="ko"
+  ?"친구는 「<b>"+nickOf(friendKey)+"</b>」 타입이었어요.<br>당신도 진단하면 두 사람의 궁합을 볼 수 있어요."
+  :"友達は「<b>"+nickOf(friendKey)+"</b>」タイプでした。<br>あなたも診断すると、二人の相性が見られます。";
+ fb.hidden=false;
+}
+
+/* ---------- quiz ---------- */
+var CHEERS=["","いい調子！","その調子！","サクサク進んでます","もうすぐ半分","半分きました！","あと少し","説明書が見えてきました","残りわずか","最後の質問です！"];
+function startQuiz(){
+ answers=[];current=0;lock=false;
+ show("quiz");renderQuestion();
+}
+function renderQuestion(){
+ var q=QUESTIONS[current];
+ var qd=lang==="ko"?QUESTIONS_KR[current]:null;
+ $("q-cur").textContent=current+1;
+ $("progress-fill").style.width=(current/QUESTIONS.length*100)+"%";
+ $("progress-bar").setAttribute("aria-valuenow",current);
+ $("q-cheer").textContent=(lang==="ko"?CHEERS_KR:CHEERS)[current]||"";
+ $("back-btn").disabled=(current===0);
+ $("q-tag").textContent=qd?qd.tag:q.tag;
+ $("q-text").innerHTML=phraseHtml(qd?qd.text:q.text);
+ var box=$("choices");box.innerHTML="";
+ q.choices.forEach(function(c,i){
+  var b=document.createElement("button");
+  b.type="button";b.className="choice"+(answers[current]===c.v?" picked":"");
+  b.innerHTML='<span class="key">'+(i+1)+'</span><span></span>';
+  b.querySelector("span:last-child").innerHTML=phraseHtml(qd?qd.choices[i]:c.t);
+  b.addEventListener("click",function(){pick(c.v,b);});
+  box.appendChild(b);
+ });
+ var body=$("q-body");
+ body.classList.remove("fade-in");void body.offsetWidth;body.classList.add("fade-in");
+}
+function pick(v,btn){
+ if(lock)return;lock=true;
+ answers[current]=v;
+ if(btn)btn.classList.add("picked");
+ setTimeout(function(){
+  lock=false;
+  if(current<QUESTIONS.length-1){current++;renderQuestion();}
+  else{finish();}
+ },260);
+}
+$("back-btn").addEventListener("click",function(){
+ if(current>0){current--;renderQuestion();}
+});
+document.addEventListener("keydown",function(e){
+ if(screens.quiz.hidden||lock)return;
+ if(e.key==="1"||e.key==="2"){
+  playPop("answer");
+  var i=Number(e.key)-1;
+  pick(QUESTIONS[current].choices[i].v,$("choices").children[i]);
+ }
+});
+
+/* ---------- scoring ---------- */
+function score(){
+ var counts={};
+ QUESTIONS.forEach(function(q,i){
+  counts[q.axis]=counts[q.axis]||{};
+  counts[q.axis][answers[i]]=(counts[q.axis][answers[i]]||0)+1;
+ });
+ var key="";
+ AXES.forEach(function(ax){
+  var l=counts[ax.id][ax.left]||0,r=counts[ax.id][ax.right]||0;
+  if(l>r)key+=ax.left;
+  else if(r>l)key+=ax.right;
+  else{
+   /* 拮抗したら核になる質問の回答で判定 */
+   var coreIdx=QUESTIONS.findIndex(function(q){return q.axis===ax.id&&q.core;});
+   key+=answers[coreIdx];
+  }
+ });
+ return {key:key,counts:counts};
+}
+function axisPercents(counts){
+ return AXES.map(function(ax){
+  var total=QUESTIONS.filter(function(q){return q.axis===ax.id;}).length;
+  var l=counts[ax.id][ax.left]||0;
+  return {ax:ax,leftPct:Math.round(l/total*100),rightPct:100-Math.round(l/total*100)};
+ });
+}
+
+/* ---------- result ---------- */
+var KV_DEFS=[
+ {field:"charge",sub:"chargeSub",label:"充電方法",labelKo:"충전 방법",icon:"bolt",color:"#b97a00",bg:"#fff6d6"},
+ {field:"happy",sub:"happySub",label:"喜ぶ言葉・されると嬉しいこと",labelKo:"기뻐하는 말·받으면 기쁜 것",icon:"heart",color:"#d81b74",bg:"#ffe9f3"},
+ {field:"ng",sub:"ngSub",label:"地雷・NG行動",labelKo:"지뢰·NG 행동",icon:"ng",color:"#6d3df0",bg:"#efe9ff"},
+ {field:"sign",sub:"signSub",label:"機嫌が悪いときのサイン",labelKo:"기분이 안 좋을 때의 신호",icon:"sign",color:"#1479c9",bg:"#e8f5ff"},
+ {field:"tips",sub:"tipsSub",label:"上手な扱い方のコツ",labelKo:"잘 다루는 요령",icon:"tip",color:"#c2187a",bg:"#ffeef7"}
+];
+function todayLine(key){
+ var d=new Date();
+ var seed=d.getFullYear()*372+(d.getMonth()+1)*31+d.getDate()+ORDER.indexOf(key)*3;
+ return (lang==="ko"?TODAY_KR:TODAY)[seed%TODAY.length];
+}
+var lastCounts=null;
+var loadingTimer=null;
+function revealResult(){
+ if(loadingTimer){clearTimeout(loadingTimer);loadingTimer=null;}
+ $("loading-overlay").hidden=true;
+ show("result");
+ playPop("jingle");
+}
+function finish(){
+ var s=score();resultKey=s.key;lastCounts=s.counts;
+ renderResult();
+ var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(reduced){revealResult();return;}
+ var overlay=$("loading-overlay"),fill=$("loading-fill");
+ overlay.hidden=false;
+ fill.classList.remove("run");void fill.offsetWidth;fill.classList.add("run");
+ playPop("confirm");
+ loadingTimer=setTimeout(revealResult,1050);
+}
+$("loading-cancel").addEventListener("click",revealResult);
+function renderResult(){
+ if(!resultKey)return;
+ var s={counts:lastCounts};
+ var t=typeData(resultKey);
+ var manual=$("manual");
+ manual.style.setProperty("--accent",t.color);
+ manual.style.setProperty("--accent-bg",t.bg);
+ var girlImg=$("result-girl-img");
+ girlImg.src=girlSrc(resultKey);girlImg.alt=t.nick;
+ $("result-deco").innerHTML=decoHtml(resultKey);
+ $("nickname").textContent=t.nick;
+ $("spec").innerHTML=specHtml(t.spec);
+
+ var kv=$("kv");kv.innerHTML="";
+ KV_DEFS.forEach(function(d){
+  var item=document.createElement("div");
+  item.className="kv-item";item.style.background=d.bg;
+  item.innerHTML='<span class="k-ic">'+ICONS[d.icon](d.color)+'</span><div><dt style="color:'+d.color+'">'+(lang==="ko"?d.labelKo:d.label)+'</dt><dd></dd></div>';
+  var dd=item.querySelector("dd");
+  dd.innerHTML=phraseHtml(t[d.field]);
+  var small=document.createElement("small");small.innerHTML=phraseHtml(t[d.sub]);dd.appendChild(small);
+  kv.appendChild(item);
+ });
+
+ var traits=$("traits");traits.innerHTML="";
+ t.traits.forEach(function(x){
+  var li=document.createElement("li");li.innerHTML='<span class="trait-text">'+phraseHtml(x)+'</span>';traits.appendChild(li);
+ });
+
+ var axesBox=$("axes");axesBox.innerHTML="";
+ axisPercents(s.counts).forEach(function(p){
+  var row=document.createElement("div");
+  var leftWin=p.leftPct>=p.rightPct;
+  row.innerHTML=
+   '<div class="axis-labels"><span class="'+(leftWin?"win":"lose")+'">'+(lang==="ko"?AXES_KR[p.ax.id][0]:p.ax.leftName)+" "+p.leftPct+'%</span>'+
+   '<span class="'+(!leftWin?"win":"lose")+'">'+p.rightPct+"% "+(lang==="ko"?AXES_KR[p.ax.id][1]:p.ax.rightName)+'</span></div>'+
+   '<div class="axis-bar"><div class="fill" style="width:'+p.leftPct+'%"></div></div>';
+  axesBox.appendChild(row);
+ });
+
+ var good=typeData(t.good),bad=typeData(t.bad);
+ $("good-girl").src=girlSrc(t.good);$("good-girl").alt=good.nick;
+ $("good-frame").style.setProperty("--tbg",good.bg);
+ $("good-deco").innerHTML=decoHtml(t.good);
+ $("good-nick").textContent=good.nick;
+ $("good-why").innerHTML=phraseHtml(t.goodWhy);
+ $("bad-girl").src=girlSrc(t.bad);$("bad-girl").alt=bad.nick;
+ $("bad-frame").style.setProperty("--tbg",bad.bg);
+ $("bad-deco").innerHTML=decoHtml(t.bad);
+ $("bad-nick").textContent=bad.nick;
+ $("bad-why").innerHTML=phraseHtml(t.badWhy);
+
+ $("today").innerHTML="<b>"+T("todayPrefix")+"</b>"+phraseHtml(todayLine(resultKey));
+
+ var shareText=withShareUrl(lang==="ko"
+  ?"나의 사용설명서가 완성됐어요.\n타입은 「"+t.nick+"」.\n"+t.funny+".\n여러분은 어떻게 다뤄지고 싶나요?\n#내사용설명서진단"
+  :"私の取扱説明書、できました。\nタイプは「"+t.nick+"」。\n"+t.funny+"。\nみんなはどう扱われたい？\n#取扱説明書診断",resultKey);
+ shareTextCurrent=shareText;
+ var shareBtn=$("share-btn");
+ shareBtn.href="https://x.com/intent/post?text="+encodeURIComponent(shareText);
+ shareBtn.setAttribute("data-share-text",shareText);
+
+ var fc=$("friend-compat");
+ if(friendKey&&friendKey!==resultKey){
+  var same=0;
+  for(var i=0;i<3;i++){if(friendKey[i]===resultKey[i])same++;}
+  var verdict=(lang==="ko"
+   ?["정반대라 서로 배울 수 있는 관계","서로 자극이 되는 관계","균형이 좋은 관계","호흡이 딱 맞는 관계"]
+   :["正反対で学び合える関係","刺激し合う関係","いいバランスの関係","息ぴったりの関係"])[same];
+  var advice=(lang==="ko"
+   ?["속도가 정반대라 일정은 일찍 상의하면 잘 풀려요.",
+     "다른 점이 자극이 돼요. 상대의 지뢰만 먼저 물어보면 안심이에요.",
+     "닮은 점과 다른 점의 균형이 좋은 두 사람이에요.",
+     "생각이 닮아서 함께 있으면 제일 편한 조합이에요."]
+   :["ペースが真逆なので、予定は早めに相談するとうまくいきます。",
+     "違うところが刺激になります。相手の地雷だけ先に聞いておくと安心です。",
+     "似ているところと違うところのバランスが良い二人です。",
+     "考え方が似ていて、一緒にいて一番楽な組み合わせです。"])[same];
+  fc.innerHTML='<div class="fc-title">'+(lang==="ko"?"친구와의 궁합":"友達との相性")+'</div>'+
+   '<div class="fc-main">'+(lang==="ko"?"친구 「":"友達「")+nickOf(friendKey)+(lang==="ko"?"」 × 나 「":"」× あなた「")+t.nick+'」<br><b>'+verdict+'</b></div>'+
+   '<div>'+advice+'</div>';
+  fc.hidden=false;
+ }else if(friendKey&&friendKey===resultKey){
+  fc.innerHTML=lang==="ko"
+   ?'<div class="fc-title">친구와의 궁합</div>'+
+    '<div class="fc-main">친구와 똑같은 「<b>'+t.nick+'</b>」 타입이었어요</div>'+
+    '<div>충전 방법도 지뢰도 똑같아요. 서로를 다루는 법을 제일 잘 아는 두 사람이에요.</div>'
+   :'<div class="fc-title">友達との相性</div>'+
+    '<div class="fc-main">友達とまったく同じ「<b>'+t.nick+'</b>」タイプでした</div>'+
+    '<div>充電方法も地雷も一緒。お互いの扱い方が一番よく分かる二人です。</div>';
+  fc.hidden=false;
+ }else{
+  fc.hidden=true;
+ }
+}
+function resultText(){
+ var t=typeData(resultKey);
+ if(lang==="ko")return withShareUrl("나의 사용설명서가 완성됐어요.\n타입은 「"+t.nick+"」.\n"+
+  "· 충전 방법: "+t.charge+"\n· 기뻐하는 말: "+t.happy+"\n· 지뢰: "+t.ng+"\n"+
+  "· 기분이 안 좋을 때의 신호: "+t.sign+"\n· 다루는 요령: "+t.tips+"\n"+
+  "여러분은 어떻게 다뤄지고 싶나요?\n#내사용설명서진단",resultKey);
+ return withShareUrl("私の取扱説明書、できました。\nタイプは「"+t.nick+"」。\n"+
+  "・充電方法："+t.charge+"\n・喜ぶ言葉："+t.happy+"\n・地雷："+t.ng+"\n"+
+  "・機嫌が悪いときのサイン："+t.sign+"\n・扱い方のコツ："+t.tips+"\n"+
+  "みんなはどう扱われたい？\n#取扱説明書診断",resultKey);
+}
+var shareTextCurrent="";
+$("share-btn").addEventListener("click",function(e){
+ e.preventDefault();
+ var url=$("share-btn").href;
+ var w=null;
+ try{w=window.open(url,"_blank");}catch(err){w=null;}
+ if(w)return;
+ function go(){var a=document.createElement("a");a.href=url;document.body.appendChild(a);a.click();a.remove();}
+ if(navigator.share){
+  navigator.share({text:shareTextCurrent}).catch(function(err){
+   if(!err||err.name!=="AbortError")go();
+  });
+ }else{
+  go();
+ }
+});
+$("copy-btn").addEventListener("click",function(){
+ if(resultKey)copyText(resultText(),T("copiedResult"));
+});
+$("retry-btn").addEventListener("click",startQuiz);
+
+/* ---------- card image save ---------- */
+var girlImgs={};
+ORDER.forEach(function(key){var im=new Image();im.src=girlSrc(key);girlImgs[key]=im;});
+function wrapText(ctx,text,maxWidth){
+ var lines=[],line="";
+ for(var i=0;i<text.length;i++){
+  var test=line+text[i];
+  if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=text[i];}
+  else line=test;
+ }
+ if(line)lines.push(line);
+ return lines;
+}
+function roundRect(ctx,x,y,w,h,r){
+ ctx.beginPath();
+ ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);
+ ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();
+}
+$("download-btn").addEventListener("click",function(){
+ if(!resultKey)return;
+ var t=typeData(resultKey);
+ var W=1080,H=1350;
+ var canvas=document.createElement("canvas");canvas.width=W;canvas.height=H;
+ var ctx=canvas.getContext("2d");
+ ctx.fillStyle="#63c7f7";ctx.fillRect(0,0,W,H);
+ ctx.strokeStyle="rgba(255,255,255,.45)";ctx.lineWidth=2;
+ for(var gx=0;gx<=W;gx+=44){ctx.beginPath();ctx.moveTo(gx,0);ctx.lineTo(gx,H);ctx.stroke();}
+ for(var gy=0;gy<=H;gy+=44){ctx.beginPath();ctx.moveTo(0,gy);ctx.lineTo(W,gy);ctx.stroke();}
+ ctx.fillStyle="#ffffff";roundRect(ctx,48,48,W-96,H-96,44);ctx.fill();
+ ctx.strokeStyle=t.color;ctx.lineWidth=8;roundRect(ctx,48,48,W-96,H-96,44);ctx.stroke();
+ ctx.save();roundRect(ctx,48,48,W-96,H-96,44);ctx.clip();
+ ctx.fillStyle=t.color;
+ for(var x=-60;x<W+60;x+=56){ctx.save();ctx.translate(x,48);ctx.rotate(-0.6);ctx.fillRect(0,-30,28,90);ctx.restore();}
+ ctx.restore();
+ var font=lang==="ko"?'"Noto Sans KR","Noto Sans KR",sans-serif':'"Zen Maru Gothic","Hiragino Maru Gothic ProN","Noto Sans KR",sans-serif';
+ ctx.textAlign="center";ctx.fillStyle="#8b6fe8";
+ ctx.font="900 34px "+font;
+ ctx.fillText(T("cardLabel"),W/2,162);
+ ctx.fillStyle=t.bg;roundRect(ctx,W/2-175,190,350,228,40);ctx.fill();
+ var gimg=girlImgs[resultKey];
+ if(gimg&&gimg.complete&&gimg.naturalWidth){
+  ctx.save();roundRect(ctx,W/2-175,190,350,228,40);ctx.clip();
+  var sc=Math.max(350/gimg.naturalWidth,228/gimg.naturalHeight);
+  var dw=gimg.naturalWidth*sc,dh=gimg.naturalHeight*sc;
+  ctx.drawImage(gimg,W/2-dw/2,190,dw,dh);
+  ctx.restore();
+ }
+ ctx.strokeStyle=t.color;ctx.lineWidth=6;roundRect(ctx,W/2-175,190,350,228,40);ctx.stroke();
+ ctx.fillStyle="#33224d";
+ ctx.font="400 72px 'Mochiy Pop One','Jua',"+font;
+ var nickLines=wrapText(ctx,t.nick,W-220);
+ var y=492;
+ nickLines.forEach(function(l){ctx.fillText(l,W/2,y);y+=86;});
+ ctx.font="900 34px "+font;ctx.fillStyle="#4a3566";
+ var specText=t.spec.replace(/<[^>]+>/g,"");
+ wrapText(ctx,specText,W-260).forEach(function(l){ctx.fillText(l,W/2,y+4);y+=48;});
+ y+=22;
+ ctx.textAlign="left";
+ KV_DEFS.forEach(function(d){
+  ctx.fillStyle=d.bg;roundRect(ctx,110,y-40,W-220,104,26);ctx.fill();
+  ctx.fillStyle=d.color;ctx.font="900 28px "+font;
+  ctx.fillText(lang==="ko"?d.labelKo:d.label,150,y);
+  ctx.fillStyle="#33224d";ctx.font="900 34px "+font;
+  var lines=wrapText(ctx,t[d.field],W-300);
+  ctx.fillText(lines[0]||"",150,y+44);
+  y+=118;
+ });
+ ctx.textAlign="center";ctx.fillStyle="#8b6fe8";ctx.font="900 32px "+font;
+ ctx.fillText(T("cardFoot"),W/2,H-70);
+ var a=document.createElement("a");
+ a.download="torisetsu-"+t.id+".png";
+ a.href=canvas.toDataURL("image/png");
+ document.body.appendChild(a);a.click();document.body.removeChild(a);
+ toast(T("cardSaved"));
+});
+
+/* ---------- girl frame deco (type-matched, fully inside frame) ---------- */
+var DECO_PATHS={
+ heart:'<path d="M12 20.5s-7-4.3-9.3-8.7C1.2 8.9 3 5.5 6.2 5.5c1.9 0 3.2 1 4 2.2h3.6c.8-1.2 2.1-2.2 4-2.2 3.2 0 5 3.4 3.5 6.3C19 16.2 12 20.5 12 20.5z"/>',
+ star:'<path d="M12 2.6l2.8 5.9 6.4.8-4.7 4.4 1.2 6.3L12 16.9l-5.7 3.1 1.2-6.3L2.8 9.3l6.4-.8z"/>',
+ sparkle:'<path d="M12 2c.9 5.4 2.6 7.1 8 8-5.4.9-7.1 2.6-8 8-.9-5.4-2.6-7.1-8-8 5.4-.9 7.1-2.6 8-8z"/>',
+ flower:'<circle cx="12" cy="6.4" r="3.6"/><circle cx="17.3" cy="10.2" r="3.6"/><circle cx="15.3" cy="16.4" r="3.6"/><circle cx="8.7" cy="16.4" r="3.6"/><circle cx="6.7" cy="10.2" r="3.6"/><circle cx="12" cy="11.8" r="2.5" fill="#ffc91f"/>',
+ ribbon:'<path d="M11 12 3.5 7.5c-1 3-1 6 0 9L11 12zM13 12l7.5-4.5c1 3 1 6 0 9L13 12z"/><circle cx="12" cy="12" r="2.4"/>',
+ clipboard:'<rect x="5.5" y="4" width="13" height="17" rx="2.5"/><rect x="9" y="2.2" width="6" height="3.8" rx="1.6" fill="#fff"/><path d="m8.8 12.6 2.1 2.1 4-4.4M8.8 17.6h6.4" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
+ sun:'<circle cx="12" cy="12" r="4.6"/><path d="M12 2.4v2.6M12 19v2.6M2.4 12H5M19 12h2.6M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19" fill="none" stroke-width="2.2" stroke-linecap="round"/>',
+ music:'<path d="M9.5 18.5V6l10-2.2v12" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.6" cy="18.5" r="2.9"/><circle cx="16.6" cy="15.8" r="2.9"/>',
+ clock:'<circle cx="12" cy="12" r="9.2"/><path d="M12 6.8V12l3.6 2.2" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>',
+ check:'<circle cx="12" cy="12" r="9.2"/><path d="m7.6 12.4 3 3 5.8-6.2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
+ compass:'<circle cx="12" cy="12" r="9.2"/><path d="m15.6 8.4-2.1 5.1-5.1 2.1 2.1-5.1z" fill="#fff"/>',
+ moon:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>',
+ mug:'<path d="M5 10h12v7.5A3.5 3.5 0 0 1 13.5 21h-5A3.5 3.5 0 0 1 5 17.5z"/><path d="M17 11.5h1.6a3 3 0 0 1 0 6H17" fill="none" stroke-width="2.2"/><path d="M8.5 3.2c-1 1.4 1 2 0 3.4M12.5 3.2c-1 1.4 1 2 0 3.4" fill="none" stroke-width="1.9" stroke-linecap="round"/><path d="M11 17.6s-2.2-1.3-2.2-2.7c0-.7.6-1.2 1.1-1.2.5 0 .9.3 1.1.6.2-.3.6-.6 1.1-.6.5 0 1.1.5 1.1 1.2 0 1.4-2.2 2.7-2.2 2.7z" fill="#fff"/>',
+ cloud:'<path d="M7 18.5a4.2 4.2 0 0 1-.6-8.3A6 6 0 0 1 18 8.6a4.6 4.6 0 0 1-.8 9.9z"/>',
+ leaf:'<path d="M5 19C5 10 11 4.5 20 4c.5 9-5 15-14 15z"/><path d="M5 19c2-6 6-10 11-12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>',
+ gear:'<circle cx="12" cy="12" r="3.4" fill="#fff"/><path d="M12 2.6v3.2M12 18.2v3.2M2.6 12h3.2M18.2 12h3.2M5.4 5.4l2.3 2.3M16.3 16.3l2.3 2.3M18.6 5.4l-2.3 2.3M7.7 16.3l-2.3 2.3" fill="none" stroke-width="2.6" stroke-linecap="round"/>',
+ wrench:'<path d="M20.2 6.8a5 5 0 0 1-6.4 4.7L6 19.3a2.1 2.1 0 0 1-3-3l7.8-7.8A5 5 0 0 1 15.5 2l-2.7 2.7 2.4 2.4L18 4.4c1 .5 1.8 1.4 2.2 2.4z"/>',
+ magnifier:'<circle cx="10.5" cy="10.5" r="6.8" fill="#fff" fill-opacity=".35"/><path d="m15.6 15.6 5.2 5.2" fill="none" stroke-width="3" stroke-linecap="round"/>',
+ bulb:'<path d="M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.2-1 2.1h-5c0-.9-.3-1.6-1-2.1A6 6 0 0 1 12 3z"/><path d="M9.4 18.6h5.2M10.2 21.2h3.6" fill="none" stroke-width="2.1" stroke-linecap="round"/>'
+};
+var TYPE_DECO={
+ kanji:["flower","heart","ribbon","clipboard","sparkle"],
+ hidamari:["sun","music","star","heart","sparkle"],
+ dandori:["check","clock","star","clipboard","sparkle"],
+ boukenka:["compass","star","sparkle","heart","star"],
+ kikiyaku:["heart","moon","mug","ribbon","sparkle"],
+ jiyujin:["cloud","moon","leaf","sparkle","heart"],
+ shokunin:["gear","wrench","star","check","sparkle"],
+ tankyu:["magnifier","bulb","star","sparkle","heart"]
+};
+var DECO_COLORS=["#ff5da2","#ffc91f","#9b7ff0","#38b6e3","#ff9ec7"];
+function decoHtml(typeKey){
+ var t=TYPES[typeKey];
+ var names=TYPE_DECO[t.id]||["heart","star","sparkle","ribbon","heart"];
+ return names.map(function(name,i){
+  var col=i===0?t.color:DECO_COLORS[(i+ORDER.indexOf(typeKey))%DECO_COLORS.length];
+  return '<i class="gd'+(i+1)+'" aria-hidden="true"><svg viewBox="0 0 24 24" fill="'+col+'" stroke="'+col+'" stroke-linejoin="round">'+DECO_PATHS[name]+'</svg></i>';
+ }).join("");
+}
+
+/* ---------- type list & guess ---------- */
+function buildTypeGrid(){
+ var grid=$("type-grid");grid.innerHTML="";
+ ORDER.forEach(function(key){
+  var t=typeData(key);
+  var b=document.createElement("button");
+  b.type="button";b.className="type-cell"+(selectedType===key?" sel":"");
+  b.style.setProperty("--tbg",t.bg);
+  b.innerHTML='<span class="tc-frame girl-frame"><img class="tc-girl" src="'+girlSrc(key)+'" alt=""><span class="girl-deco" aria-hidden="true">'+decoHtml(key)+'</span></span><div class="tn"></div>';
+  b.querySelector(".tn").textContent=t.nick;
+  b.addEventListener("click",function(){selectType(key);});
+  grid.appendChild(b);
+ });
+}
+function selectType(key){
+ selectedType=key;
+ buildTypeGrid();
+ var t=typeData(key);
+ var detail=$("type-detail");
+ detail.innerHTML=
+  '<div class="td-girl girl-frame" style="--tbg:'+t.bg+'"><img src="'+girlSrc(key)+'" alt=""><span class="girl-deco" aria-hidden="true">'+decoHtml(key)+'</span></div>'+
+  '<div class="td-nick"></div><p class="td-spec"></p><dl class="kv" style="margin-top:18px"></dl>';
+ detail.querySelector(".td-nick").textContent=t.nick;
+ detail.querySelector(".td-spec").innerHTML=specHtml(t.spec);
+ var kv=detail.querySelector(".kv");
+ KV_DEFS.forEach(function(d){
+  var item=document.createElement("div");
+  item.className="kv-item";item.style.background=d.bg;
+  item.innerHTML='<span class="k-ic">'+ICONS[d.icon](d.color)+'</span><div><dt style="color:'+d.color+'">'+(lang==="ko"?d.labelKo:d.label)+'</dt><dd></dd></div>';
+  item.querySelector("dd").innerHTML=phraseHtml(t[d.field]);
+  kv.appendChild(item);
+ });
+ detail.hidden=false;
+ addWinControls(detail);
+ var guess=withShareUrl(lang==="ko"
+  ?"예상! 너는 「"+t.nick+"」 타입인 것 같아.\n사용설명서 진단 해보고 맞으면 알려줘!\n#내사용설명서진단"
+  :"予想！あなたは「"+t.nick+"」タイプだと思う。\n取扱説明書診断やってみて、当たってたら教えて！\n#取扱説明書診断",key);
+ var gt=$("guess-text");gt.textContent=guess;gt.hidden=false;
+ $("guess-copy-btn").hidden=false;
+ $("guess-hint").textContent=lang==="ko"
+  ?"「"+t.nick+"」(으)로 도전 문구를 만들었어요. 복사해서 친구에게 보내주세요."
+  :"「"+t.nick+"」で挑戦文を作りました。コピーして友達に送ってください。";
+}
+$("guess-copy-btn").addEventListener("click",function(){
+ if(selectedType)copyText($("guess-text").textContent,T("copiedGuess"));
+});
+function openTypes(from){
+ if(from==="result"&&!resultKey)from="title";
+ typesReturn=from;
+ buildTypeGrid();
+ show("types");
+}
+function returnFromTypes(){
+ if(typesReturn==="result"&&!resultKey){show("title");return;}
+ show(typesReturn);
+ if(typesReturn==="quiz")renderQuestion();
+}
+$("open-types-btn").addEventListener("click",function(){openTypes("title");});
+$("open-guess-btn").addEventListener("click",function(){
+ openTypes("title");
+ setTimeout(function(){$("guess-box").scrollIntoView({behavior:"smooth",block:"center"});},60);
+});
+$("result-types-btn").addEventListener("click",function(){openTypes("result");});
+$("result-guess-btn").addEventListener("click",function(){
+ openTypes("result");
+ setTimeout(function(){$("guess-box").scrollIntoView({behavior:"smooth",block:"center"});},60);
+});
+$("types-back-btn").addEventListener("click",returnFromTypes);
+$("types-start-btn").addEventListener("click",startQuiz);
+$("start-btn").addEventListener("click",startQuiz);
+
+/* ---------- language & sound toggles ---------- */
+function updateSoundBtn(){
+ var b=$("sound-btn");
+ b.textContent=soundOn?"🔊":"🔇";
+ b.setAttribute("aria-label",soundOn?T("soundOn"):T("soundOff"));
+}
+function applyLang(next){
+ lang=next;
+ try{localStorage.setItem("torisetsu-lang",lang);}catch(e){}
+ document.documentElement.lang=lang;
+ document.title=T("docTitle");
+ var meta=document.querySelector('meta[name="description"]');
+ if(meta)meta.setAttribute("content",T("docDesc"));
+ $("ribbon-text").textContent=T("ribbon");
+ document.querySelectorAll("[data-i18n]").forEach(function(el){el.textContent=T(el.getAttribute("data-i18n"));});
+ document.querySelectorAll("[data-i18n-html]").forEach(function(el){el.innerHTML=T(el.getAttribute("data-i18n-html"));});
+ $("manual-preview").setAttribute("data-label",T("mpLabel"));
+ document.querySelectorAll("[data-win-key]").forEach(function(el){el.setAttribute("data-win",T(el.getAttribute("data-win-key")));});
+ $("lang-ja").classList.toggle("active",lang==="ja");
+ $("lang-ko").classList.toggle("active",lang==="ko");
+ updateSoundBtn();
+ renderFriendBanner();
+ if(!screens.quiz.hidden)renderQuestion();
+ if(resultKey)renderResult();
+ if(!screens.types.hidden){
+  buildTypeGrid();
+  if(selectedType)selectType(selectedType);
+  else $("guess-hint").textContent=T("guessHintDefault");
+ }
+}
+$("lang-ja").addEventListener("click",function(){if(lang!=="ja")applyLang("ja");});
+$("lang-ko").addEventListener("click",function(){if(lang!=="ko")applyLang("ko");});
+$("sound-btn").addEventListener("click",function(){
+ soundOn=!soundOn;
+ try{localStorage.setItem("torisetsu-sound",soundOn?"on":"off");}catch(e){}
+ updateSoundBtn();
+ if(soundOn)playPop("confirm");
+});
+/* ---------- desktop shortcut icons ---------- */
+$("desk-start").addEventListener("click",goHome);
+$("quiz-home-btn").addEventListener("click",goHome);
+$("result-home-btn").addEventListener("click",goHome);
+$("types-home-btn").addEventListener("click",goHome);
+$("desk-types").addEventListener("click",function(){
+ openTypes(currentScreen==="types"?typesReturn:currentScreen);
+});
+$("desk-guess").addEventListener("click",function(){
+ openTypes(currentScreen==="types"?typesReturn:currentScreen);
+ setTimeout(function(){$("guess-box").scrollIntoView({behavior:"smooth",block:"center"});},60);
+});
+$("desk-sound").addEventListener("click",function(){$("sound-btn").click();});
+
+/* ---------- window buttons (_ □ ×): never a dead end ---------- */
+function addWinControls(el){
+ if(el.querySelector(":scope > .win-controls"))return;
+ var c=document.createElement("span");
+ c.className="win-controls";
+ c.innerHTML='<button type="button" class="win-btn" data-win-act="min" aria-label="最小化してトップへ">_</button>'+
+  '<button type="button" class="win-btn" data-win-act="max" aria-label="最大化">□</button>'+
+  '<button type="button" class="win-btn" data-win-act="close" aria-label="閉じる">×</button>';
+ el.appendChild(c);
+}
+document.querySelectorAll(".winbar").forEach(addWinControls);
+document.addEventListener("click",function(e){
+ var b=e.target.closest?e.target.closest(".win-btn"):null;
+ if(!b)return;
+ var act=b.getAttribute("data-win-act");
+ var win=b.closest(".winbar");
+ if(act==="min"){goHome();return;}
+ if(act==="max"){
+  document.body.classList.toggle("win-max");
+  if(win)win.scrollIntoView({block:"start"});
+  return;
+ }
+ /* close: back to previous screen / home */
+ if(b.closest("#loading-overlay")){
+  if(loadingTimer){clearTimeout(loadingTimer);loadingTimer=null;}
+  $("loading-overlay").hidden=true;
+  show("quiz");renderQuestion();
+ }else if(b.closest("#type-detail")){
+  $("type-detail").hidden=true;
+  selectedType=null;buildTypeGrid();
+  $("guess-text").hidden=true;$("guess-copy-btn").hidden=true;
+  $("guess-hint").textContent=T("guessHintDefault");
+ }else if(b.closest("#guess-box")){
+  returnFromTypes();
+ }else if(win&&win.classList.contains("pr-slot")){
+  win.hidden=true;
+ }else{
+  goHome();
+ }
+});
+
+/* ---------- cursor pop + heart/star burst on tap ---------- */
+var ARROW_SVG='<svg viewBox="0 0 26 30" aria-hidden="true"><path d="M4 2 L21 13 L13.5 14.5 L17 23 L12.5 25 L9 16.5 L4 21 Z" fill="#ff5da2" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/></svg>';
+var SPARKS=[["♥","#ff5da2",-30,-26],["★","#ffc91f",26,-32],["♥","#9b7ff0",34,8],["★","#63c7f7",-34,10],["♥","#ff9ec7",2,-40]];
+document.addEventListener("pointerdown",function(e){
+ if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ if(e.clientX==null)return;
+ var pop=document.createElement("span");
+ pop.className="cursor-pop";pop.innerHTML=ARROW_SVG;
+ pop.style.left=e.clientX+"px";pop.style.top=e.clientY+"px";
+ document.body.appendChild(pop);
+ SPARKS.forEach(function(sp){
+  var el=document.createElement("span");
+  el.className="cursor-spark";el.textContent=sp[0];el.style.color=sp[1];
+  el.style.left=e.clientX+"px";el.style.top=e.clientY+"px";
+  el.style.setProperty("--dx",sp[2]+"px");el.style.setProperty("--dy",sp[3]+"px");
+  document.body.appendChild(el);
+  setTimeout(function(){el.remove();},680);
+ });
+ setTimeout(function(){pop.remove();},680);
+},{passive:true});
+
+applyLang(lang);
+})();
+</script>
+</body>
+</html>
